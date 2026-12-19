@@ -1,6 +1,6 @@
 # Special Weapon Variants
 
-A special weapon variant replaces one or more fixed family traits and retains every family trait it does not replace. “Final fixed traits” below is the complete set active on that weapon and does not consume regular-affix slots.
+A special weapon variant replaces one or more fixed family traits and retains every family trait it does not replace. “Final fixed traits” below is the complete set active on that weapon and does not consume main-affix slots.
 
 Material determines base Attack Damage, base Attack Speed, and durability, so the tables list only additional Runeforged traits.
 

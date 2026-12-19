@@ -2,21 +2,24 @@
 
 ## 支持环境
 
-下表中的 Fabric Loader 是最低可用版本，不要求使用当前最新版。Fabric API 只需选择与 Minecraft 版本完全对应的可用版本。
+按 Minecraft 版本选择下表中的 Modrinth 下载链接。安装对应版本的 Fabric Loader，再将 Runeforged 和匹配该 Minecraft 版本的 Fabric API 放入实例的 `mods/` 文件夹。
 
-| Minecraft | Fabric Loader 最低版本 | Fabric API | Java |
+| Minecraft | Runeforged 下载 | Fabric Loader 最低版本 | Java |
 | --- | --- | --- | --- |
-| 1.21.11 | 0.17.3 | 对应 1.21.11 的版本 | 21 或更高 |
-| 26.1 | 0.18.4 | 对应 26.1 的版本 | 25 或更高 |
-| 26.2 | 0.18.4 | 对应 26.2 的版本 | 25 或更高 |
-| 26.3 | 0.18.4 | 对应 26.3 的版本 | 25 或更高 |
+| 26.3 | [0.2.4](https://modrinth.com/mod/runeforged/version/r4nr7lFy) | 0.19.3 | 25 或更高 |
+| 26.4 快照 3、4 | [0.2.4](https://modrinth.com/mod/runeforged/version/UMH2Wd3c) | 0.19.3 | 25 或更高 |
+| 26.4 快照 1、2 | [0.2.3](https://modrinth.com/mod/runeforged/version/sIJTQbym) | 0.19.3 | 25 或更高 |
+| 26.2 | [0.2.3](https://modrinth.com/mod/runeforged/version/dOI0y6qq) | 0.18.4 | 25 或更高 |
+| 26.1、26.1.1、26.1.2 | [0.2.3](https://modrinth.com/mod/runeforged/version/5jNA0y1G) | 0.18.4 | 25 或更高 |
+| 1.21.11 | [0.2.3](https://modrinth.com/mod/runeforged/version/aXBsDEPu) | 0.17.3 | 21 或更高 |
 
-上述 Minecraft 版本目前均使用 Runeforged 0.2.2，但安装时仍须选择文件名中 Minecraft 版本完全对应的 JAR。开发与测试可能使用更新的 Fabric Loader 或 Fabric API，这不代表玩家必须升级到相同版本。
+!!! note "26.4 快照与正式版"
+    文件名中的 `26.4` 表示版本系列。上表中的两个 26.4 包仅列出对应快照。使用 26.4 或 26.4.1 正式版时，请先在 [Modrinth 版本列表](https://modrinth.com/mod/runeforged/versions)确认有对应的正式版构建。
 
 !!! warning "世界版本"
     不支持把已经由 Minecraft 26.x 打开或保存的世界直接降级到 1.21.11。切换 Minecraft 版本前请备份世界，并使用独立实例。
 
-JEI 和 Mod Menu 是可选兼容模组。JEI 可用于查看配方；符文石能否作用于某件装备，取决于装备品质、词条数量和特殊状态。
+Mod Menu 和 JEI 均为可选模组。26.4 快照包未启用 JEI 集成。其他版本可通过 JEI 查看配方，符文石能否作用于某件装备取决于装备品质、词条数量和特殊状态。
 
 ## 客户端与服务器
 

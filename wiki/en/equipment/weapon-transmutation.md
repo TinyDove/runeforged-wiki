@@ -1,6 +1,6 @@
 # Weapon Transmutation
 
-Runeforged has seven Transmutations: Heavy, Sharp, Pure, Order, Mystery, Origin, and Triad. They are applied at a Smithing Table with a Reforging Stone. A Transmutation is a fixed affix, does not consume a regular-affix slot, and a weapon can have only one at a time. Applying another directly replaces it.
+Runeforged has seven Transmutations: Heavy, Sharp, Pure, Order, Mystery, Origin, and Triad. They are applied at a Smithing Table with a Reforging Stone. A Transmutation is a fixed effect independent of main-affix capacity, and a weapon can have only one at a time. Applying another directly replaces it.
 
 ## Smithing Table Recipes
 
@@ -14,11 +14,11 @@ Runeforged has seven Transmutations: Heavy, Sharp, Pure, Order, Mystery, Origin,
 | Sealed Gem | Weapon | Reforging Stone | Origin |
 | Infusion Gem | Weapon | Reforging Stone | Triad |
 
-The base must be one affixable, non-Cursed weapon without an Infused Gem modification. Applying the same Transmutation produces no result; another Transmutation is replaced directly.
+The base must be one affixable, non-Cursed weapon without a Charged Gem modification. Both tiers of [Gem Weapons](infused-gems.md#gem-weapons) are ineligible. Applying the same Transmutation produces no result. A different Transmutation replaces the existing one.
 
-To remove a Transmutation, place a Reforging Stone in both the template and addition slots and the transmuted weapon in the base slot. Its quality and regular affixes are unaffected.
+To remove a Transmutation, place a Reforging Stone in both the template and addition slots and the transmuted weapon in the base slot. Its quality and main affixes are unaffected.
 
-Applying an [Infused Gem](infused-gems.md) removes an existing Transmutation. The weapon cannot receive another Transmutation while the gem remains; Reforging removes the gem and makes Transmutation available again.
+Applying a [Charged Gem modification](infused-gems.md) removes an existing Transmutation. The weapon cannot receive another Transmutation while the gem remains; Reforging removes the gem and makes Transmutation available again.
 
 ## Effects
 

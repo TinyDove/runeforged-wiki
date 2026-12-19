@@ -1,6 +1,6 @@
 # Elements, Resistances & Status Effects
 
-Weapons can gain Elemental Damage from regular Affixes, Physical conversion, or [Elemental Enchantments](elemental-enchantments.md).
+Weapons can gain Elemental Damage from main affixes, Physical conversion, or [Elemental Enchantments](elemental-enchantments.md). Ruby, Lapis Lazuli, Amethyst, and Emerald [Gem Weapons](../equipment/infused-gems.md#gem-weapons) deal Fire, Frost, Lightning, and Holy base damage respectively.
 
 Resistance is measured in percent: positive values reduce damage and negative values are weaknesses. Base resistance, Elite resistance, and status modifiers are clamped to `-100%–95%`; Elemental Resistance Penetration is subtracted afterward, so effective resistance can fall below `-100%`.
 
@@ -49,7 +49,7 @@ Resistance is measured in percent: positive values reduce damage and negative va
 
 - In water: Fire `+25%`, Frost `-25%`, Lightning `-25%`.
 - Exposed to rain: Lightning `-25%`; this is the same environment weakness as water and does not stack with it.
-- Burning: Frost `-25%` and Physical resistance `-10%`.
+- Burning reduces Frost resistance by `25%` and increases incoming physical melee and projectile damage by `10%`. See [damage cooldowns](damage-pipeline.md#damage-cooldown) for how burn ticks interact with later attacks.
 - Frost Slow: Fire `-25%` and Frost `-10%`.
 - Lightning-struck state: all elemental resistances `-15%`, plus `+15%` incoming Physical melee/projectile damage.
 - Holy defensive buff: all elemental resistances `+15%`.

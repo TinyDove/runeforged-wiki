@@ -2,11 +2,11 @@
 
 ## Which Minecraft versions are supported?
 
-Runeforged 0.2.2 supports Minecraft 1.21.11, 26.1, 26.2, and 26.3. Install the Runeforged JAR and Fabric API build made for your exact Minecraft version.
+Use Runeforged 0.2.4 for Minecraft 26.3 and 26.4 Snapshots 3 and 4. Use 0.2.3 for 1.21.11, 26.1 through 26.1.2, 26.2, and 26.4 Snapshots 1 and 2. See the [installation table](installation.md) for downloads. The 26.4 snapshot builds do not list the stable 26.4 or 26.4.1 releases as supported.
 
 ## Must Fabric Loader and Fabric API be the latest versions?
 
-No. The minimum Fabric Loader is 0.17.3 for Minecraft 1.21.11 and 0.18.4 for Minecraft 26.1, 26.2, and 26.3. Fabric API only needs to be a compatible build for the selected Minecraft version; newer development versions are not mandatory for players.
+No. The minimum Fabric Loader is 0.17.3 for Minecraft 1.21.11, 0.18.4 for Minecraft 26.1 and 26.2, and 0.19.3 for Minecraft 26.3 and 26.4. Fabric API only needs to be a compatible build for the selected Minecraft version.
 
 ## Is the mod required on both client and server?
 

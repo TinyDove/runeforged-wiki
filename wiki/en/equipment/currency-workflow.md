@@ -20,9 +20,9 @@ These recipes use a crafting table. Counts are totals for the complete recipe. C
 | Infusion Gem | 6 Lapis Lazuli, 2 Gold Ingots, 1 Diamond |
 | Ascension Stone | 4 Gold Ingots, 4 Diamonds, 1 Netherite Ingot |
 
-Four [Infused Gems](infused-gems.md) are also craftable. Each uses one ordinary Infusion Gem in the center and eight matching materials in the outer ring.
+Five [Charged Gems](infused-gems.md) are also craftable. Each uses one ordinary Infusion Gem in the center and eight matching materials in the outer ring.
 
-## Quality and Regular-Affix Count
+## Quality and Main-Affix Count
 
 | Quality | Regular affixes |
 | --- | ---: |
@@ -31,35 +31,35 @@ Four [Infused Gems](infused-gems.md) are also craftable. Each uses one ordinary 
 | Rare | 4–5 |
 | Legendary | 5, plus a Legendary Affix |
 
-These are the normal limits. Infused Obsidian raises the Rare-or-higher regular-affix capacity to six; the other three Infused Gems lower it to four. Magic remains capped at three.
+These are the normal limits. Charged Obsidian raises the Rare-or-higher main-affix capacity to six; the other four Charged Gems lower it to four. Magic remains capped at three.
 
 ## Shaping Stone
 
-Turns Common equipment with no regular affixes into Magic equipment and adds one random regular affix.
+Turns Common equipment with no main affixes into Magic equipment and adds one random main affix.
 
-**Celestial version:** a Celestial Shaping Stone does not perform ordinary shaping. It selects Masterwork affixes; with two already selected, it selects a different affix to masterwork. See [Masterwork](masterwork.md).
+**Celestial version:** a Celestial Shaping Stone selects Masterwork affixes; with two already selected, it selects a different affix to masterwork. See [Masterwork](masterwork.md).
 
 ## Reinforcement Stone
 
-Adds one random regular affix to Magic equipment with 1–2 regular affixes, up to three. Quality remains Magic.
+Adds one random main affix to Magic equipment with 1–2 main affixes, up to three. Quality remains Magic.
 
-**Celestial version:** a Celestial Reinforcement Stone does not add a regular affix. It establishes or raises Masterwork Quality; see [Masterwork](masterwork.md).
+**Celestial version:** a Celestial Reinforcement Stone establishes or raises Masterwork Quality; see [Masterwork](masterwork.md).
 
 ## Tempering Stone
 
-Adds one random regular affix to non-Cursed equipment below its regular-affix limit. At four affixes the item becomes Rare; the limit is five.
+Adds one random main affix to non-Cursed equipment below its main-affix limit. At four affixes the item becomes Rare; the limit is five.
 
 When a weapon first becomes Rare and still has no direct damage affix, the newly added affix is selected from weapon damage affixes.
 
-**Celestial version:** a Celestial Tempering Stone adds at least T1 and has a `10%` chance to attempt an eligible regular T0, falling back to T1 when none is available.
+**Celestial version:** a Celestial Tempering Stone adds at least T1 and has a `10%` chance to attempt an eligible T0 main affix, falling back to T1 when none is available.
 
 ## Reforging Stone
 
-Clears Runeforged forging and repairs durability according to the number of removed regular affixes.
+Resets quality, mutable affixes, and enchantments, then repairs durability according to the number of removed main affixes.
 
-It cannot be used on Legendary equipment, any Cursed equipment (including Alien and Rune-Cursed), equipment carrying a Sealed Affix, or an item with no Runeforged equipment data. It clears quality, all mutable equipment affixes, and enchantments.
+**Eligibility:** the item is neither Legendary nor Cursed, and either has Runeforged equipment data or a removable Charged Gem modification. A Sealed fixed Affix does not prevent Reforging and is preserved.
 
-| Removed regular affixes | Maximum durability repaired |
+| Removed main affixes | Maximum durability repaired |
 | ---: | ---: |
 | 1 | 15% |
 | 2 | 30% |
@@ -69,47 +69,49 @@ It cannot be used on Legendary equipment, any Cursed equipment (including Alien 
 
 At a Smithing Table, a Reforging Stone also has a separate use: combine it with target equipment and a higher-material blank weapon of the same family or armor of the same slot for [Equipment Material Upgrade](material-upgrade.md). Material Upgrade does not perform the clearing or repair operation described above.
 
-Both ordinary and Celestial Reforging remove an [Infused Gem](infused-gems.md). A gem-modified Common item with no Runeforged equipment data can still be reforged to remove the gem.
+A Common item carrying only a [Charged Gem modification](infused-gems.md) is also eligible. Ordinary and Celestial Reforging remove the modification, after which another gem or Transmutation can be applied.
 
-**Celestial version:** a Celestial Reforging Stone first follows the ordinary clearing, repair, and eligibility rules, then retains one regular main affix from the item's highest Tier. Ties are resolved randomly. The retained affix keeps its name, Tier, and rolled value, and the result is Magic equipment with that single regular affix. If no regular affix can be retained, the result is the same as ordinary Reforging.
+**Celestial version:** a Celestial Reforging Stone first follows the ordinary clearing, repair, and eligibility rules, then retains one main affix from the item's highest Tier. Ties are resolved randomly. The retained affix keeps its name, Tier, and rolled value, and the result is Magic equipment with that single main affix. If no main affix can be retained, the result is the same as ordinary Reforging.
 
 ## Stripping Stone
 
-Removes one random regular affix. The item drops from Rare to Magic below four regular affixes. Removing its final regular affix clears mutable Runeforged properties, while Sealed Affixes remain.
+Removes one random main affix. The item drops from Rare to Magic below four main affixes. Removing its final main affix returns the item to Common quality, while Sealed Affixes remain.
 
-**Celestial version:** a Celestial Stripping Stone removes the bottom regular affix in the displayed tooltip list instead of choosing randomly.
+**Celestial version:** a Celestial Stripping Stone removes the bottom main affix in the displayed tooltip list instead of choosing randomly.
 
 ## Penance Stone
 
-Replaces one lowest-Tier regular affix. If several share the lowest Tier, one is selected randomly. The replacement is compatible with the item, and total affix count remains unchanged.
+Replaces one lowest-Tier main affix. If several share the lowest Tier, one is selected randomly. The replacement is compatible with the item, and total affix count remains unchanged.
 
-**Celestial version:** a Celestial Penance Stone replaces the top displayed affix among those tied for the lowest Tier. The new affix has a `5%` chance to attempt an eligible regular T0.
+**Celestial version:** a Celestial Penance Stone replaces the top displayed affix among those tied for the lowest Tier. The new affix has a `5%` chance to attempt an eligible T0 main affix.
 
 ## Edict Stone
 
-Rerolls the values of all non-masterworked regular affixes within their existing Tiers. Names, Tiers, count, quality, masterworked affixes, Legendary Affixes, and other special affixes remain unchanged. It cannot be used when every otherwise eligible affix is masterworked.
+Rerolls the values of all non-masterworked main affixes within their existing Tiers. Names, Tiers, count, quality, masterworked affixes, Legendary Affixes, and other special affixes remain unchanged. It cannot be used when every otherwise eligible affix is masterworked.
 
-**Celestial version:** a Celestial Edict Stone rerolls only the non-masterworked regular affix with the lowest relative value inside its Tier. Every other affix remains unchanged.
+**Celestial version:** a Celestial Edict Stone rerolls only the non-masterworked main affix with the lowest relative value inside its Tier. Every other affix remains unchanged.
 
 ## Ascension Stone
 
-Turns Common, Magic, or Rare equipment Legendary, fills it to five regular affixes, and adds one T1 Legendary Affix. A Legendary weapon gains the fixed `10%` All Damage affix; Legendary armor gains fixed `10%` All Damage Reduction.
+Turns Common, Magic, or Rare equipment Legendary, fills it to five main affixes, and adds one T1 Legendary Affix. A Legendary weapon gains the fixed `10%` All Damage affix; Legendary armor gains fixed `10%` All Damage Reduction.
+
+The target cannot carry a Sealed fixed Affix.
 
 **Celestial version:** a Celestial Ascension Stone is used only on Legendary equipment. It turns the item Mythic and raises its preserved Legendary Affix to fixed maximum-value T0.
 
 ## Celestial Fragment
 
-Rerolls the Legendary Affix on Legendary or Mythic equipment that already has one. A Mythic result remains maximum-value T0. Regular affixes, quality, the fixed Legendary bonus, Sealed Affixes, and other special effects remain unchanged.
+Rerolls the Legendary Affix on Legendary or Mythic equipment that already has one. A Mythic result remains maximum-value T0. Main affixes, quality, the fixed Legendary bonus, Sealed Affixes, and other special effects remain unchanged.
 
 ## Sealed Gem
 
 Turns Rare equipment into Cursed equipment.
 
-**Eligible equipment:** Rare equipment with at least one regular affix.
+**Eligible equipment:** Rare equipment with at least one main affix.
 
 Results:
 
-- a Rare item becomes Cursed and preserves its regular affixes;
+- a Rare item becomes Cursed and preserves its main affixes;
 - the curse area gains 2–3 T3–T1 affixes: `75%` for two, `25%` for three;
 - one negative curse is added.
 
@@ -119,7 +121,7 @@ Sealed Gems are also ingredients for Origin Transmutation and Ancient Rune-Curse
 
 ## Infusion Gem
 
-Eligible non-Common equipment gains `25–100` Infusion Value while incomplete. At `100%`, an existing Infusion Affix can be replaced and progress is cleared. Cursed equipment cannot reroll after receiving its first Infusion Affix; Nature Rune-Cursed Weapons can repeat the cycle. See [Infusion](infusion.md).
+Eligible non-Common equipment gains `25–100` Infusion Value while incomplete. At `100%`, an existing Infusion Affix can be replaced and progress is cleared. Cursed equipment cannot reroll after receiving its first Infusion Affix; Nature Rune-Cursed Weapons can repeat the cycle.
 
 **Celestial version:** a Celestial Infusion Gem creates an Infusion Affix regardless of progress, then rolls one chosen affix's value three times and keeps the best. The target must still allow infusion; see [Infusion](infusion.md).
 
@@ -127,15 +129,15 @@ Infusion Gems are also ingredients for Triad Transmutation and Nature Rune-Curse
 
 ## Alien Gem
 
-Turns equipment into Alien equipment and makes `1–5` random changes. A change may preserve the current affix state, replace or distort an affix, or add affixes; each Add Regular Affixes result attempts to add a random `1–5` compatible affixes. See [Alien Gem](alien-orb.md) for the full change pool, capacity, and T0 affixes.
+Turns equipment into Alien equipment and makes `1–5` random changes. A change may preserve the current affix state, replace or distort an affix, or add affixes; each Add Main Affixes result attempts to add a random `1–5` compatible affixes. See [Alien Gem](alien-orb.md) for the full change pool, capacity, and T0 affixes.
 
 **Celestial version:** a Celestial Alien Gem uses the same change pool and affix-capacity rules, then performs `4–6` random-change rolls; see [Celestial Alien Gem](alien-orb.md#celestial-alien-gem).
 
 ## Non-Crafted Currency Version Chances
 
-When monsters, chests, fishing, or another non-crafted source creates a currency, it first checks for a Celestial currency. Shaping Stones, Reinforcement Stones, and Tempering Stones that do not become Celestial can then become Advanced or Sealed currency. Each item in a multi-item reward checks separately.
+Celestial, Advanced, and Sealed currencies are mutually exclusive versions. The Advanced or Sealed chances in the table apply to the base version. Each item in a multi-item reward determines its version independently.
 
-| Base currency | Celestial currency | If it does not become Celestial |
+| Base currency | Celestial currency | Base version becomes Advanced or Sealed |
 | --- | ---: | --- |
 | Shaping Stone | `0.25%` | Monster, chest, and Elite rewards: `5%` to become an Advanced Shaping Stone or Sealed Shaping Stone; fishing: `50%`. Both outcomes are equally likely |
 | Reinforcement Stone | `0.25%` | Monster, chest, and Elite rewards: `5%` to become an Advanced Reinforcement Stone or Sealed Reinforcement Stone; fishing: `50%`. Both outcomes are equally likely |
@@ -154,23 +156,23 @@ Four Ascension Stones craft one Celestial Ascension Stone directly. Other Celest
 
 | Currency | Difference from the base version |
 | --- | --- |
-| Celestial Shaping Stone | Randomly masterworks up to two existing regular main affixes; with two already selected, selects a different affix to masterwork |
+| Celestial Shaping Stone | Randomly masterworks up to two existing main affixes; with two already selected, selects a different affix to masterwork |
 | Celestial Reinforcement Stone | Adds `1.0–4.0` Masterwork Quality up to the normal `25.0` cap; randomly masterworks one affix if none is selected |
-| Celestial Tempering Stone | Adds at least T1; has a `10%` chance to attempt an eligible regular T0 and falls back to T1 when none is available |
-| Celestial Reforging Stone | Retains one randomly selected regular main affix from the highest Tier, preserving its name, Tier, and value; the result is single-affix Magic equipment |
-| Celestial Stripping Stone | Removes the bottom regular affix in the displayed list |
+| Celestial Tempering Stone | Adds at least T1; has a `10%` chance to attempt an eligible T0 main affix and falls back to T1 when none is available |
+| Celestial Reforging Stone | Keeps one random highest-Tier main affix with its original name, Tier, and value, producing a Magic item. With no main affix, ordinary Reforging applies |
+| Celestial Stripping Stone | Removes the bottom main affix in the displayed list |
 | Celestial Alien Gem | Uses the full Alienation change pool for `4–6` random-change rolls |
 | Celestial Sealed Gem | Gives Rare equipment three curse-area affixes with at least one T1; reshapes the entire curse area and negative curse on Cursed equipment |
 | Celestial Infusion Gem | Creates an Infusion Affix regardless of progress; chooses one affix and rolls its value three times, keeping the best |
-| Celestial Penance Stone | Replaces the top displayed affix among those tied for the lowest Tier; the new affix has a `5%` chance to attempt an eligible regular T0 |
-| Celestial Edict Stone | Among non-masterworked regular affixes, rerolls only the one with the lowest relative roll within its Tier; preserves masterworked affixes and every other regular or Legendary Affix |
+| Celestial Penance Stone | Replaces the top displayed affix among those tied for the lowest Tier; the new affix has a `5%` chance to attempt an eligible T0 main affix |
+| Celestial Edict Stone | Among non-masterworked main affixes, rerolls only the one with the lowest relative roll within its Tier; preserves masterworked affixes and every other regular or Legendary Affix |
 | Celestial Ascension Stone | Turns Legendary equipment Mythic and raises its preserved Legendary Affix to fixed maximum-value T0 |
 
 See [Masterwork](masterwork.md) for the complete Celestial Shaping, Celestial Reinforcement, and Masterwork Quality rules.
 
 ## Dismantling Equipment
 
-Place at least two Runeforged items with regular affixes in a 2×2 or 3×3 crafting grid. The result is a number of Rune Fragments equal to the total regular-affix count of all inputs. Cursed, Alien, Infusion, and other special effects add no fragments. Legendary weapons cannot be dismantled.
+Place at least two Runeforged items with main affixes in a 2×2 or 3×3 crafting grid. The result is a number of Rune Fragments equal to the total main-affix count of all inputs. Cursed, Alien, Infusion, and other special effects add no fragments. Legendary weapons cannot be dismantled.
 
 ## Rune Fragment Recipes
 

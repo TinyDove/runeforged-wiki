@@ -12,5 +12,3 @@ This section collects default data that players can directly obtain or use.
 | [Equipment Currency Reference](currencies.md) | Currency effects and major restrictions |
 | [Player Commands](commands.md) | Query, level, DPS, and information commands |
 | [Default Configuration](default-config.md) | Major default rules configurable by servers |
-
-Alien T0, Cursed, Rune, and other special affixes are documented in their own system pages instead of being mixed into the regular affix pool.

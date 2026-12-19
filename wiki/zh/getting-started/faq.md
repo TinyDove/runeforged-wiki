@@ -2,11 +2,11 @@
 
 ## 支持哪些 Minecraft 版本？
 
-Runeforged 0.2.2 支持 Minecraft 1.21.11、26.1、26.2 与 26.3。下载时应选择文件名与 Minecraft 版本完全对应的 Runeforged JAR 和 Fabric API。
+Minecraft 26.3 和 26.4 快照 3、4 使用 Runeforged 0.2.4。1.21.11、26.1 至 26.1.2、26.2 和 26.4 快照 1、2 使用 0.2.3。请按[安装表](installation.md)选择下载包。26.4 的快照包没有标注支持 26.4 或 26.4.1 正式版。
 
 ## Fabric Loader 和 Fabric API 必须使用最新版吗？
 
-不需要。Minecraft 1.21.11 的最低 Fabric Loader 是 0.17.3；26.1、26.2 与 26.3 的最低版本是 0.18.4。Fabric API 只需使用与 Minecraft 版本对应的兼容包；开发时采用的较新版本不是强制要求。
+不需要。Minecraft 1.21.11 的最低 Fabric Loader 是 0.17.3；26.1 与 26.2 的最低版本是 0.18.4；26.3 与 26.4 的最低版本是 0.19.3。Fabric API 只需使用与 Minecraft 版本对应的兼容包。
 
 ## 客户端和服务器都需要安装吗？
 

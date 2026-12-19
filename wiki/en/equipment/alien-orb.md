@@ -1,6 +1,6 @@
 # Alien Gem
 
-An Alien Gem turns equipment into Alien equipment and applies several random changes. The result can be dramatically stronger, weaker, or keep its current affix state.
+An Alien Gem turns equipment into Alien equipment and rolls one or more random changes. The result can be stronger, weaker, or keep its current affixes.
 
 ## Using an Alien Gem
 
@@ -22,20 +22,20 @@ A standard Alienation makes `1–5` random-change rolls. Each roll chooses equal
 | Change | Result |
 | --- | --- |
 | Blank change | Preserves the current affix state |
-| Replace affix | Removes one random regular affix and rolls a compatible replacement |
+| Replace affix | Removes one random main affix and rolls a compatible replacement |
 | Add negative curse | Adds one compatible negative curse if the original item had none; removes it if the original item already had one |
-| Add regular affixes | Attempts to add a random `1–5` compatible affixes, limited by remaining capacity and the available affix pool |
-| Change Tier | Changes one regular affix to a different non-T0 Tier |
-| Reroll value | Rerolls one regular affix inside its existing Tier |
+| Add main affixes | Attempts to add a random `1–5` compatible affixes, limited by remaining capacity and the available affix pool |
+| Change Tier | Selects another T4–T1 Tier for one main affix |
+| Reroll value | Rerolls one main affix inside its existing Tier |
 | Add T0 | Adds one eligible Alien T0 if the item has no Alien T0 |
-| Add maximum T2 | Adds one extra compatible Sealed Affix at maximum-value T2; at most once per Alienation |
-| Distort highest Tier | Multiplies one highest-Tier regular affix by `0.8–1.5` |
+| Add maximum T2 | Adds one extra compatible fixed Affix at maximum-value T2; at most once per Alienation. It is distinct from a Sealed fixed Affix |
+| Distort highest Tier | Multiplies one highest-Tier main affix by `0.8–1.5` |
 | Empower Infusion | Multiplies an existing Infusion Affix by `1.2–1.5` |
 | Break the Masterwork limit | With effective Masterwork, raises Masterwork Quality beyond its normal limit; at most once per Alienation |
 
-Distortion can reduce the selected affix to `80%` of its former value. If the distorted regular affix crosses beyond the T1 maximum into T0, its value is normalized to that affix's fixed regular-T0 value.
+Distortion can reduce the selected affix to `80%` of its former value. If the distorted main affix crosses beyond the T1 maximum into T0, its value is normalized to that affix's fixed T0 value.
 
-Masterworked affixes are excluded from Change Tier, Reroll Value, and Distort Highest Tier. If Replace Affix selects a masterworked affix, its Masterwork selection transfers to the replacement.
+Change Tier, Reroll Value, and Distort Highest Tier select from non-masterworked affixes. If Replace Affix selects a masterworked affix, its Masterwork selection transfers to the replacement.
 
 Breaking the Masterwork limit can produce at most `50.0` quality. Its minimum depends on the quality before Alienation:
 
@@ -47,15 +47,15 @@ An old quality of 5 or lower therefore produces `30–50`; an old quality of 25 
 
 ## Affix Count
 
-When Add Regular Affixes is selected, it attempts to add a random `1–5` compatible affixes. The final number depends on remaining space and the available affix pool. Alienation preserves an existing Infused Gem and uses its modified regular-affix capacity.
+When Add Main Affixes is selected, it attempts to add a random `1–5` compatible affixes. The final number depends on remaining space and the available affix pool. Alienation preserves an existing Charged Gem modification and uses its modified main-affix capacity.
 
-Regular and curse-area affixes can therefore total:
+The following limits count main and curse-area affixes together.
 
 | Gem state | Without a separate Legendary Affix | With a separate Legendary Affix |
 | --- | ---: | ---: |
-| No Infused Gem | 8 | 7 |
-| Infused Obsidian | 9 | 8 |
-| Infused Amethyst, Lapis Lazuli, or Ruby | 7 | 6 |
+| Unmodified equipment and both tiers of non-Obsidian Gem Weapons | 8 | 7 |
+| Charged Obsidian modification or either tier of Obsidian weapon | 9 | 8 |
+| Charged Amethyst, Lapis Lazuli, Ruby, or Emerald modification | 7 | 6 |
 
 ## Weapon T0 Affixes
 

@@ -8,7 +8,7 @@ Runeforged groups chests into T3, T2, and T1 reward tiers.
 - **T2:** Desert Pyramid, Stronghold, Nether Fortress, Woodland Mansion, ordinary Trial Chamber rewards.
 - **T3:** Mineshaft, village houses, Ruined Portal, and lower-tier shipwreck/ocean-ruin chests.
 
-Chest weapons and armor can generate Runeforged quality and affixes. Sword rewards have a `60%` chance to become a mod weapon family. A blank weapon has a `1%` chance to become Rune-Cursed, and generated equipment may carry one Sealed Affix. Eligible non-Rune equipment also has a `1%` total chance to carry one of the four Infused Gems.
+Chest weapons and armor can generate Runeforged quality and affixes. Sword rewards have a `60%` chance to become a mod weapon family. A blank weapon has a `1%` chance to become Rune-Cursed, and a generated weapon may carry one Sealed fixed Affix. Eligible equipment also has a `1%` total chance to carry one of the five Charged Gem modifications; gem modification and Rune-Cursed generation are mutually exclusive results.
 
 ## T3 Rewards
 
@@ -21,7 +21,7 @@ Independent currency chances:
 - Stripping Stone `1%`
 - Alien Gem `2%`
 
-Ultra-rare pool: `0.15%` total trigger chance. Penance Stone, Celestial Fragment, Edict Stone, Sealed Gem, Infusion Gem, and the Infused Gem pool each have weight 40; Ascension Stone has weight 20.
+Ultra-rare pool: `0.15%` total trigger chance. Penance Stone, Celestial Fragment, Edict Stone, Sealed Gem, Infusion Gem, and the Charged Gem pool each have weight 40; Ascension Stone has weight 20.
 
 Extra equipment: `10%` chance, with 80% Magic / 20% Rare quality; another `20%` chance for that item to generate Cursed.
 
@@ -42,7 +42,7 @@ Independent currency chances:
 - Edict Stone `0.5%`
 - Sealed Gem `0.5%`
 - Infusion Gem `0.5%`
-- Infused Gem pool `0.5%`
+- Charged Gem pool `0.5%`
 
 Ultra-rare pool: `0.3%` total trigger chance, with the same six weight-40 entries and one weight-20 Ascension Stone entry as T3.
 
@@ -65,18 +65,18 @@ Independent currency chances:
 - Edict Stone `1.5%`
 - Sealed Gem `1.5%`
 - Infusion Gem `1.5%`
-- Infused Gem pool `1.5%`
+- Charged Gem pool `1.5%`
 - Ascension Stone `0.5%`
 
 Ultra-rare pool: `0.3%` total trigger chance, with the same six weight-40 entries and one weight-20 Ascension Stone entry.
 
-Every Infused Gem pool success selects one of Infused Obsidian, Amethyst, Lapis Lazuli, or Ruby equally.
+Every Charged Gem pool success selects one of Charged Obsidian, Amethyst, Lapis Lazuli, Ruby, or Emerald equally.
 
 Extra equipment: `35%` chance, with 95% Rare / 5% Legendary quality; another `20%` chance for that item to generate Cursed.
 
 ## Extra Weapon Rewards
 
-Some chests can contain one additional Runeforged weapon selected for that chest. It can become a mod weapon, Rune-Cursed Weapon, an item with a Sealed Affix, or—when not Rune-Cursed—an item with one of the four Infused Gems, and uses the chest tier's quality rules.
+Some chests can contain one additional Runeforged weapon selected for that chest. It can become a mod weapon, Rune-Cursed Weapon, or an item with a Sealed Affix or one of the five Charged Gem modifications, and uses the chest tier's quality rules. Rune-Cursed generation and gem modification are mutually exclusive.
 
 ## Villager Currency Trades
 
@@ -119,4 +119,4 @@ Affixable equipment obtained from merchants generates with these weights:
 - 27% Rare
 - 3% Legendary
 
-Merchant weapons may become mod weapon families and can receive Cursed, Alien, or Sealed properties. Eligible generated merchant equipment also uses the `1%` total Infused Gem chance.
+Merchant weapons may become mod weapon families and can receive Cursed, Alien, or Sealed properties. Eligible generated merchant equipment also uses the `1%` total Charged Gem modification chance.

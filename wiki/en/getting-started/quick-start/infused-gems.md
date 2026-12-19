@@ -1,14 +1,15 @@
-# Infused Gems
+# Charged Gem Modifications
 
-Infused Gems adjust regular main affixes before an equipment build is completed. They apply to affixable Common or Magic weapons and armor, with one gem per item.
+Five Charged Gems modify main affixes before an equipment build is completed.
 
-| Gem | Effect | Rare-or-higher limit |
+| Gem | Modification effect | Rare-or-higher main-affix limit |
 | --- | --- | ---: |
-| Infused Obsidian | All regular main-affix values ×`0.85` | 6 |
-| Infused Amethyst | Top regular main-affix value ×`2` | 4 |
-| Infused Lapis Lazuli | Maximum value of non-T0 regular main affixes `+20%` | 4 |
-| Infused Ruby | Flat damage and damage reduction ×`1.5`; compound damage increases only its flat part | 4 |
+| Charged Obsidian | Main-affix effects `-10%` | 6 |
+| Charged Amethyst | Top main affix `+100%` | 4 |
+| Charged Lapis Lazuli | Non-T0 main-affix maximum `+33%` | 4 |
+| Charged Ruby | Main-affix flat damage and damage reduction `+75%` | 4 |
+| Charged Emerald | Blessing, Shelter, and Slayer `+75%` | 4 |
 
-To craft one, place an Infusion Gem in the center of a `3×3` crafting grid and eight matching materials around it. Combine the result with equipment to apply it.
+Place one ordinary Infusion Gem in the center and eight matching raw materials around it. Affixable Common or Magic weapons and armor can carry one modification at a time. Reforging removes it so you can choose again. [Gem Weapons](../../equipment/infused-gems.md#gem-weapons) already have an inherent affix and cannot be modified with a gem.
 
-[See complete crafting materials and related rules](../../equipment/infused-gems.md)
+[See complete effects, crafting materials, and related rules](../../equipment/infused-gems.md)

@@ -49,13 +49,14 @@ plugins:
             Weapons & Skills: 武器与战技
             World & Combat: 世界与战斗
             Equipment Forging: 装备锻造
+            Charged Gem Modifications: 充能宝石改造
             Special Weapon Systems: 特殊武器系统
             Curses & Infusion: 诅咒与灌注
             Legendary & Celestial Forging: 传说与天界锻造
             Equipment: 装备系统
             Equipment Quality & Affixes: 品质与词条
             Equipment Currency: 装备通货
-            Infused Gems: 注灵宝石改造
+            Charged Gems & Gem Weapons: 充能宝石与宝石武器
             Equipment Material Upgrade: 装备材质升阶
             Infusion: 灌注系统
             Cursed Equipment: 诅咒系统
@@ -106,7 +107,7 @@ nav:
           - Weapons & Skills: getting-started/quick-start/weapons.md
           - World & Combat: getting-started/quick-start/world-and-combat.md
           - Equipment Forging: getting-started/quick-start/equipment-forging.md
-          - Infused Gems: getting-started/quick-start/infused-gems.md
+          - Charged Gem Modifications: getting-started/quick-start/infused-gems.md
           - Special Weapon Systems: getting-started/quick-start/special-weapons.md
           - Curses & Infusion: getting-started/quick-start/curses-and-infusion.md
           - Legendary & Celestial Forging: getting-started/quick-start/legendary-and-celestial.md
@@ -117,7 +118,7 @@ nav:
       - Equipment Material Upgrade: equipment/material-upgrade.md
       - Infusion: equipment/infusion.md
       - Cursed Equipment: equipment/curses.md
-      - Infused Gems: equipment/infused-gems.md
+      - Charged Gems & Gem Weapons: equipment/infused-gems.md
       - Weapon Transmutation: equipment/weapon-transmutation.md
       - Special Weapon Variants: equipment/special-weapon-variants.md
       - Rune-Cursed Weapons: equipment/rune-cursed-weapons.md

@@ -1,6 +1,6 @@
 # Weapon Affixes
 
-This page lists weapon affixes available from ordinary equipment generation and regular affix forging. Flat-damage ranges are base values at a `1.00` coefficient; see [Weapon Base Stats](weapon-base-stats.md#flat-damage-coefficients) for the actual coefficient of each Weapon Family and Variant.
+This page lists weapon affixes available from ordinary equipment generation and main affix forging. Flat-damage ranges are base values at a `1.00` coefficient; see [Weapon Base Stats](weapon-base-stats.md#flat-damage-coefficients) for the actual coefficient of each Weapon Family and Variant.
 
 All ranges are unmasterworked base values. A masterworked affix displays `Tier+` and applies the item's Masterwork Quality multiplier; see [Masterwork](../equipment/masterwork.md).
 
@@ -116,7 +116,9 @@ Against a Giant variant, independent multipliers also apply: Giant Slayer `×2.0
 | Lightning/Holy | Lightning flat, compound, and conversion conflict with their Holy counterparts |
 | Additional | Sun conflicts with Frost side; Shadows with Holy side; Storms with Fire side; Otherworlds with Lightning side |
 
-Elemental Resistance Penetration can roll only after the weapon already has elemental flat, compound, or conversion damage.
+## Roll Prerequisites
+
+- Elemental Resistance Penetration can roll only after the weapon already has elemental flat, compound, or conversion damage.
 
 ## Weapon Restrictions
 

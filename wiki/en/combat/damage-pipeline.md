@@ -12,19 +12,23 @@ Physical flat-damage Affixes and the flat portion of Physical Compound Damage fi
 
 The final coefficient is determined by the Weapon Family and Special Weapon Variant. See [Weapon Base Stats](../reference/weapon-base-stats.md#flat-damage-coefficients) and [Special Weapon Variants](../equipment/special-weapon-variants.md#flat-damage-coefficients) for the complete data.
 
+Gem Weapon base damage uses its native type: Ruby is Fire, Lapis Lazuli is Frost, Amethyst is Lightning, Emerald is Holy, and Obsidian is Physical. Added Physical flat damage still follows this section.
+
 ### Physical Conversion
 
 Physical-to-element conversion uses the Physical total above and does not include vanilla enchantment damage.
 
-Physical-to-element conversion can exceed `100%`. Elemental damage is created at the full conversion percentage, while remaining Physical Damage cannot fall below `0`. For example, `100` Physical Damage with `120%` Physical-to-Fire results in `120` Fire Damage and `0` Physical Damage.
-
-Random Physical-to-element conversion uses only the portion below `100%` that other conversion has not already occupied. It has no effect once existing conversion has reached or exceeded `100%`.
+Static Physical-to-element conversion creates Elemental Damage at its full percentage, which can exceed `100%` in total. Only the combined percentage deducted from remaining Physical Damage is capped at `100%`, so Physical Damage cannot fall below `0`. Random conversion uses only the share below `100%` not already occupied by static conversion and has no effect once static conversion reaches or exceeds `100%`. For example, `100` Physical Damage with `120%` Physical-to-Fire results in `120` Fire Damage and `0` Physical Damage.
 
 ### Elemental Damage
 
 Each element is calculated separately:
 
-`Element = [(Element flat Affixes + Element Compound flat) × final Elemental coefficient + converted Physical] × (1 + Elemental Damage % + element-specific bonus)`
+`Element = [Native Element Base + (Element flat Affixes + Element Compound flat) × final Elemental coefficient + converted Physical] × (1 + Elemental Damage % + element-specific bonus)`
+
+Elemental-to-Physical conversion occurs after Elemental Damage % is applied. The converted Physical then receives Physical Damage %, so this route benefits from both Elemental Damage % and Physical Damage %.
+
+Some Transmutations randomly convert total damage into an element after this stage. Matching Elemental Resistance Penetration applies to the converted damage, while Elemental Damage % is resolved from the pre-conversion damage type.
 
 ## Weapon Damage Multipliers
 
@@ -86,3 +90,14 @@ Legendary reduction itself is capped at `80%`, and the entire armor-affix stage 
 Fire, Frost, Lightning, Holy effects and Physical armor-break thresholds use the corresponding raw damage bucket before Armor and resistance.
 
 Physical hits apply 4-second Armor Break. Raw Physical Damage of `5 / 10 / 40` adds `5% / 10% / 25%`, stacking up to `50%`. It acts alongside Slice's Armor reduction. Monster-sourced Physical Armor Break does not affect players.
+
+## Damage Cooldowns in 0.2.4 {#damage-cooldown}
+
+When a target takes damage, a short cooldown can block a second hit of equal or lower damage. Version 0.2.4 fixes four cases.
+
+- **Burning** deals damage independently and preserves the target's previous cooldown. For example, a 6-damage burn tick no longer cancels a 4-damage attack that follows it.
+- **Multi-element hits** apply the physical and elemental parts of a single attack separately. Earlier damage no longer limits a later element to the difference between the two amounts. Armor and resistances still apply as usual.
+- **Lava** no longer interferes with a player's next melee attack. If the last damage came from lava, the attack clears that cooldown. Cooldowns from other sources still apply.
+- **Daggers** allow another hit of equal damage to land in full `4 ticks` (about `0.2 seconds` at normal speed) after a basic dagger hit or Slice. Attack charge and [Weapon Skill cooldowns](weapon-skills-and-offhand.md) are separate.
+
+These rules preserve the target's absolute invulnerability.
