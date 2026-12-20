@@ -1,6 +1,6 @@
 # Masterwork
 
-Masterwork selects up to `2` existing main affixes and raises their effective values according to the item's Masterwork Quality; affix count and Tier remain unchanged.
+Masterwork selects main affixes on an item and raises their effective values according to the item's Masterwork Quality. It does not add affixes or change their Tiers.
 
 ## Effect and Display
 
@@ -10,11 +10,12 @@ For Masterwork Quality `Q`, a masterworked affix uses:
 Effective value = original affix value × (1 + Q / 100)
 ```
 
-At `20.0` Masterwork Quality, for example, each masterworked affix is `20%` stronger. One item can have at most `2` masterworked affixes.
+At `20.0` Masterwork Quality, for example, each masterworked affix is `20%` stronger. One item can have at most `2` masterworked affixes. An [Exceptional Weapon](exceptional-weapons.md) that doubles Masterwork bonuses gains `40%` at the same quality.
 
 - A masterworked affix displays `Tier+`, such as `T1+`.
 - The tooltip displays Masterwork Quality to one decimal place.
-- All resolved regular weapon and armor affixes use the same multiplier, including damage, mitigation, Health, and Durability.
+- Damage, mitigation, Health, and Durability affixes use the same multiplier.
+
 - Legendary, Infusion, Sealed, fixed Rune, and Curse Affixes cannot be masterworked.
 
 ## Eligible Equipment
@@ -36,29 +37,23 @@ Creating the first masterworked affix sets Masterwork Quality to `1.0`.
 
 ## Celestial Reinforcement Stone
 
-The Celestial Reinforcement Stone raises Masterwork Quality:
+A Celestial Reinforcement Stone adds 1.0–4.0 Masterwork Quality in steps of 0.1. You cannot use another once quality reaches 25.0.
 
-- Each use adds `1.0–4.0` in steps of `0.1`.
-- Normal Masterwork Quality is capped at `25.0`.
-- It cannot be used at `25.0`.
-- If the item has no masterworked affix, it first selects `1` main affix at random.
+- **Starting with this stone** — One random main affix becomes masterworked. Including the initial 1.0 point, quality reaches 2.0–5.0.
+- **Existing Masterwork Quality** — If the item has lost all masterworked affixes, the stone selects one again at random.
 
-If the item has no stored Masterwork Quality, its first direct Celestial Reinforcement use also establishes the initial `1.0` quality, so the resulting total is `2.0–5.0`. If the item retains stored quality but has no masterworked affix, the stone selects one affix and adds only the usual `1.0–4.0`, up to the `25.0` cap.
+## How Other Rune Stones Affect Masterwork
 
-## Currency Interactions
-
-- **Edict Stone and Celestial Edict Stone:** do not reroll masterworked affixes; they affect only non-masterworked affixes.
+- **Edict Stones and Celestial Edict Stones** reroll only the values of affixes that have not been masterworked.
 - **Stripping Stone and Celestial Stripping Stone:** can remove a masterworked affix. Its Masterwork selection is then removed.
 - **Penance Stone and Celestial Penance Stone:** replacing a masterworked affix with a different affix removes its selection; it does not transfer automatically. A replacement with the same affix name can retain the selection.
-- **Reforging Stone:** clears main affixes and Masterwork selections, but preserves the Masterwork Quality already accumulated on the item.
+- **Reforging Stones** clear Masterwork selections and keep accumulated Masterwork Quality.
 - **Celestial Shaping Stone:** can later use that preserved quality when selecting affixes again.
 
 Accumulated Masterwork Quality is preserved. It provides no stat bonus while no affix is selected and becomes effective again after new affixes are selected.
 
 ## Alienation
 
-Alienation protects Masterwork state:
-
 - Tier changes, within-Tier value rerolls, and highest-Tier distortion skip masterworked affixes.
-- If affix replacement selects a masterworked affix, its Masterwork selection transfers to the replacement.
-- Equipment with effective Masterwork can roll the Masterwork overlimit change described in [Alien Gem](alien-orb.md).
+- Replacing a masterworked affix transfers its Masterwork bonus to the new affix.
+- If at least one affix is masterworked, Alienation can raise Masterwork Quality above the normal limit. See [Alien Gem](alien-orb.md).

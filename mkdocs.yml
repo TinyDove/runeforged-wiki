@@ -55,13 +55,14 @@ plugins:
             Legendary & Celestial Forging: 传说与天界锻造
             Equipment: 装备系统
             Equipment Quality & Affixes: 品质与词条
-            Equipment Currency: 装备通货
+            Rune Stones and Equipment Forging: 符文石与装备塑造
             Charged Gems & Gem Weapons: 充能宝石与宝石武器
             Equipment Material Upgrade: 装备材质升阶
             Infusion: 灌注系统
             Cursed Equipment: 诅咒系统
             Weapon Transmutation: 武器质变
             Special Weapon Variants: 特殊武器变体
+            Exceptional Weapons: 卓越武器
             Rune-Cursed Weapons: 符文诅咒武器
             Alien Gem: 异化宝石
             Masterwork: 装备精造
@@ -82,9 +83,12 @@ plugins:
             Weapon Base Stats: 武器基础数据
             Weapon Affixes: 全武器词条表
             Armor Affixes: 全护甲词条表
-            Equipment Currency Reference: 装备通货速查
+            Rune Stone and Gem Reference: 符文石与宝石速查
             Player Commands: 玩家指令
             Default Configuration: 默认配置
+            Configuration: 配置
+            Configuration Guide: 配置指南
+            Server Customization: 服主自定义规则
 
 markdown_extensions:
   - admonition
@@ -114,13 +118,14 @@ nav:
       - Frequently Asked Questions: getting-started/faq.md
   - Equipment:
       - Equipment Quality & Affixes: equipment/quality-and-affixes.md
-      - Equipment Currency: equipment/currency-workflow.md
+      - Rune Stones and Equipment Forging: equipment/currency-workflow.md
       - Equipment Material Upgrade: equipment/material-upgrade.md
       - Infusion: equipment/infusion.md
       - Cursed Equipment: equipment/curses.md
       - Charged Gems & Gem Weapons: equipment/infused-gems.md
       - Weapon Transmutation: equipment/weapon-transmutation.md
       - Special Weapon Variants: equipment/special-weapon-variants.md
+      - Exceptional Weapons: equipment/exceptional-weapons.md
       - Rune-Cursed Weapons: equipment/rune-cursed-weapons.md
       - Alien Gem: equipment/alien-orb.md
       - Masterwork: equipment/masterwork.md
@@ -141,6 +146,9 @@ nav:
       - Weapon Base Stats: reference/weapon-base-stats.md
       - Weapon Affixes: reference/weapon-affixes.md
       - Armor Affixes: reference/armor-affixes.md
-      - Equipment Currency Reference: reference/currencies.md
+      - Rune Stone and Gem Reference: reference/currencies.md
       - Player Commands: reference/commands.md
       - Default Configuration: reference/default-config.md
+  - Configuration:
+      - Configuration Guide: reference/configuration-guide.md
+      - Server Customization: reference/server-customization.md

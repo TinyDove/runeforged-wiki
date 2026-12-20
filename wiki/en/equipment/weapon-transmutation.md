@@ -1,8 +1,18 @@
 # Weapon Transmutation
 
-Runeforged has seven Transmutations: Heavy, Sharp, Pure, Order, Mystery, Origin, and Triad. They are applied at a Smithing Table with a Reforging Stone. A Transmutation is a fixed effect independent of main-affix capacity, and a weapon can have only one at a time. Applying another directly replaces it.
+Transmutation can change a weapon’s damage type, Attack Speed, or Critical Strike effects. A weapon can have one Transmutation at a time. It takes no main affix slot.
+
+## Eligible weapons
+
+| Action | Weapons |
+| --- | --- |
+| Add, change, or remove | Regular weapons that can have affixes, [Exceptional Weapons](exceptional-weapons.md), ordinary Cursed weapons, and weapons cursed with a Sealed Gem |
+| Remove only | Alien weapons with an existing Transmutation |
+| No changes | Rune-Cursed Weapons, [Gem Weapons and weapons modified with Charged Gems](infused-gems.md), and [Mirrored weapons](currency-workflow.md#mirror) |
 
 ## Smithing Table Recipes
+
+### Apply a Transmutation
 
 | Template slot | Base slot | Addition slot | Result |
 | --- | --- | --- | --- |
@@ -14,11 +24,15 @@ Runeforged has seven Transmutations: Heavy, Sharp, Pure, Order, Mystery, Origin,
 | Sealed Gem | Weapon | Reforging Stone | Origin |
 | Infusion Gem | Weapon | Reforging Stone | Triad |
 
-The base must be one affixable, non-Cursed weapon without a Charged Gem modification. Both tiers of [Gem Weapons](infused-gems.md#gem-weapons) are ineligible. Applying the same Transmutation produces no result. A different Transmutation replaces the existing one.
+Applying the same Transmutation produces no result. A different Transmutation replaces the current one.
 
-To remove a Transmutation, place a Reforging Stone in both the template and addition slots and the transmuted weapon in the base slot. Its quality and main affixes are unaffected.
+### Remove a Transmutation
 
-Applying a [Charged Gem modification](infused-gems.md) removes an existing Transmutation. The weapon cannot receive another Transmutation while the gem remains; Reforging removes the gem and makes Transmutation available again.
+| Template slot | Base slot | Addition slot | Result |
+| --- | --- | --- | --- |
+| Reforging Stone | Transmuted weapon | Reforging Stone | Remove Transmutation |
+
+The weapon keeps its quality and main affixes.
 
 ## Effects
 
@@ -27,17 +41,23 @@ Applying a [Charged Gem modification](infused-gems.md) removes an existing Trans
 | Heavy | Shaping Stone | `+25%` Physical Damage; `-50%` Elemental Damage; `-10%` Attack Speed |
 | Sharp | Reinforcement Stone | `-40%` base Physical Damage; `+50%` Physical Damage |
 | Pure | Stripping Stone | `50%` Physical converted to Holy; `-25%` Physical Damage; `-75%` Fire/Frost/Lightning Damage |
-| Order | Tempering Stone | When several damage types are present: highest type `-25%`, lowest type `+50%` |
+| Order | Tempering Stone | If a hit deals multiple damage types, the next hit deals `25%` less of the strongest type and `50%` more of the weakest |
 | Mystery | Alien Gem | `+25%` Critical Strike Chance; non-critical hits `-20%` Elemental Damage; critical hits `-20%` Physical Damage |
-| Origin | Sealed Gem | Highest element `+20%`; all other damage `-40%` |
+| Origin | Sealed Gem | The element that deals the most damage on a hit deals `20%` more damage. All other damage is reduced by `40%` |
 | Triad | Infusion Gem | `-50%` Physical Damage; rotating Fire–Frost / Frost–Lightning / Lightning–Fire pair gains `+25%` |
 
 ## Order and Triad
 
-Order records the highest and lowest damage buckets of a multi-type hit. On the next calculation, the recorded highest receives `-25%` and the lowest `+50%`. Replacing or removing the Transmutation clears the record.
+Order changes the damage of your next hit based on the previous hit. For example, an Order weapon hits for 30 Physical, 20 Fire, and 10 Frost. On the next hit, multiply Physical damage by 0.75 and Frost damage by 1.5. Fire damage stays unchanged.
 
-Triad advances its empowered pair after every hit: Fire–Frost → Frost–Lightning → Lightning–Fire → Fire–Frost. Physical Damage always receives `-50%`; replacing or removing the Transmutation resets the cycle.
+Triad starts with Fire and Frost. Each hit advances the pair from Fire–Frost to Frost–Lightning to Lightning–Fire and back to Fire–Frost. Changing or removing the Transmutation resets both Order and Triad.
 
-## Generated Transmutations
+## Finding Transmuted Weapons
 
-Eligible generated weapons have a `5%` chance to carry a Transmutation. A weapon with one cannot roll another, and Rune-Cursed Weapons do not receive generated Transmutations. Sources include monster weapons, chest weapon rewards, and some treasure-generated weapons.
+Eligible weapons from monsters and chests have a `5%` chance to come with a Transmutation.
+
+## Related Pages
+
+- [Rune Stones and Equipment Forging](currency-workflow.md)
+- [Special Weapon Variants](special-weapon-variants.md)
+- [Weapon Affixes](../reference/weapon-affixes.md)

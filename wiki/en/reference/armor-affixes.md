@@ -1,6 +1,6 @@
 # Armor Affixes
 
-This page lists armor affixes available from ordinary equipment generation and main affix forging. Slot labels are strict: Movement Speed appears only on Boots, for example.
+This page lists the ranges and eligible slots for main armor affixes. Slot labels are strict: Movement Speed appears only on Boots, for example.
 
 All ranges are unmasterworked base values. A masterworked affix displays `Tier+` and applies the item's Masterwork Quality multiplier; see [Masterwork](../equipment/masterwork.md).
 
@@ -10,7 +10,7 @@ All ranges are unmasterworked base values. A masterworked affix displays `Tier+`
 - Armor and Armor Toughness are applied first, enchantment protection next, and percentage reduction affixes last.
 - Armor is capped at `50`. The first `30` points use the Armor/Toughness formula; points above 30 provide additional reduction. The actual percentage depends on hit size and Toughness.
 - Except for the fixed Legendary affix, all applicable reductions add together: All Damage Reduction, damage-category reduction, chestplate Physical/Elemental reduction, and one active Shelter.
-- Fixed Legendary All Damage Reduction is independent: `10%` per ordinary Legendary armor piece or `15%` per Mythic piece, summed with an `80%` cap.
+- Each Legendary armor piece grants 10% All Damage Reduction. Upgrading it to Mythic with a Celestial Ascension Stone raises that to 15%. Add the bonuses from all pieces up to 80%, then apply this reduction separately from other defenses.
 - `Combined reduction = 1 - (1 - additive reduction) × (1 - Legendary reduction)`.
 - The complete armor-affix stage can remove at most `80%` of the damage entering it, leaving at least `20%`.
 - Dodge applies only to melee and projectile damage and does not affect sources that bypass armor affixes.

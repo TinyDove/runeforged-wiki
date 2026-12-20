@@ -1,34 +1,38 @@
 # Legendary & Celestial Forging
 
-## Legendary Equipment
+## Legendary and Mythic Equipment
 
-An Ascension Stone turns Common, Magic, or Rare equipment Legendary: it fills five main affixes and adds one T1 Legendary Affix. Legendary weapons also have fixed All Damage, while Legendary armor has fixed All Damage Reduction.
+An Ascension Stone turns Common, Magic, or Rare equipment Legendary: it fills five main affixes and adds one T1 Legendary Affix. Legendary weapons also have fixed All Damage, while Legendary armor has fixed All Damage Reduction. Equipment with a fixed Sealed affix cannot be ascended.
 
-A Celestial Fragment rerolls only the Legendary Affix. Main affixes and other special properties remain as they were.
+A Celestial Ascension Stone upgrades Legendary equipment to Mythic and raises its existing Legendary affix to its maximum T0 value. You can use a Celestial Fragment to replace this affix on either quality. The new affix on a Mythic item is still a maximum-value T0.
 
-## T0 Main Affixes
+## Celestial Rune Stones and Gems
 
-A main affix that has T1 can rarely break through to T0. It keeps the original affix name and eligibility rules, occupies a main-affix slot, and has a fixed value equal to `120%` of that affix's maximum T1 value.
-
-T0 main affixes can appear on equipment from non-crafted sources, or when Alien distortion pushes a main affix beyond the T1 maximum. A Celestial Tempering Stone has a `10%` chance to attempt a T0 main affix for its new affix; a Celestial Penance Stone has a `5%` chance for its replacement.
-
-## Celestial Currency
-
-Celestial versions provide stronger, more certain, or more focused forms of their base currency. A Celestial Tempering Stone adds at least T1; a Celestial Reforging Stone clears the item but retains one randomly chosen affix among its highest-Tier main affixes, including that affix's name, Tier, and value; a Celestial Sealed Gem creates three curse-area affixes with at least one T1 and can reshape the curse area of Cursed equipment; a Celestial Infusion Gem performs a direct stronger Infusion.
-
-Celestial currencies can also be used in Rune-Cursed recipes. See the Rune-Cursed Weapons page for their effects; other Celestial currency differences and recipes are listed on the Equipment Currency page.
+Celestial versions can change how a Rune Stone or gem works. For example, a Celestial Tempering Stone adds a T1 or T0 main affix, while a Celestial Shaping Stone is used for Masterwork.
 
 ## Masterwork
 
 A Celestial Shaping Stone randomly masterworks up to `2` existing main affixes. Celestial Reinforcement Stones then raise Masterwork Quality, which increases those affixes' effective values by the same percentage. The normal quality limit is `25.0`.
 
-Masterwork preserves the existing affix count and Tiers, and raises only the effective values of selected affixes. Alienating masterworked equipment can also push Masterwork Quality into the `30–50` range.
+Masterwork does not add affixes or change their Tiers. Alienating masterworked equipment can also push Masterwork Quality into the `30–50` range.
+
+## T0 Main Affixes and Sanctification
+
+A regular main affix with a T1 range can occasionally reach T0. It keeps its name and slot, with a value fixed at `120%` of its maximum T1 value. You can find equipment with T0 affixes or obtain them through Alienation, Celestial Tempering Stones, or Celestial Penance Stones.
+
+A [Sanctification Gem](../../equipment/currency-workflow.md#sanctification) raises one random eligible main affix to T0 and locks it permanently. The item can no longer become Cursed.
+
+## Preview a result or copy an item
+
+Apply an Omen of Fate and swap materials in the crafting grid to compare outcomes. Taking the finished item consumes the Omen.
+
+Use a Celestial Mirror on a finished non-Cursed item to make a copy with fixed properties. The original stays in the grid and can still be forged.
 
 ## Full Documentation
 
 - [Equipment Quality & Affixes](../../equipment/quality-and-affixes.md)
 - [Masterwork](../../equipment/masterwork.md)
-- [Equipment Currency & Celestial Recipes](../../equipment/currency-workflow.md)
+- [Celestial Rune Stone and Gem Recipes](../../equipment/currency-workflow.md#celestial-recipes)
 - [Rune-Cursed Weapons](../../equipment/rune-cursed-weapons.md)
 - [Equipment Material Upgrade](../../equipment/material-upgrade.md)
 - [Infusion](../../equipment/infusion.md)

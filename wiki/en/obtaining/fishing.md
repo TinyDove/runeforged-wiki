@@ -1,42 +1,27 @@
 # Fishing Rewards
 
-In open water, a fish catch can be replaced by one Runeforged reward.
+In open water, a fish catch can be replaced by one Runeforged reward. If you catch several items at once, you keep the rest.
 
-## Chance
+## Chance per successful catch
 
-With Luck 0 and no Luck of the Sea, the chance is approximately `2.94%`. Luck of the Sea increases the treasure share and reduces the fish share, increasing this chance.
+The table assumes 0 Luck and no Luck of the Sea. In open water, each successful catch has about a `2.5%` chance to yield a Runeforged reward.
 
-`Chance = (treasure chance × 50%) ÷ fish chance × server fishing multiplier`
-
-This reward cannot trigger outside open water.
-
-## Reward Pool
-
-| Reward | Weight |
+| Reward | Chance per catch |
 | --- | ---: |
-| Rare Iron weapon | 40 |
-| Alien Iron weapon | 10 |
-| Shaping Stone | 10 |
-| Reinforcement Stone | 10 |
-| Reforging Stone | 10 |
-| Tempering Stone | 4 |
-| Stripping Stone | 5 |
-| Alien Gem | 5 |
-| Edict Stone | 2.5 |
-| Penance Stone | 2.5 |
-| Celestial Fragment | 2.5 |
-| Sealed Gem | 2.5 |
-| Infusion Gem | 2.5 |
-| Charged Gem pool | 2.5 |
-| Ascension Stone | 1 |
+| Iron weapon | 1.1312% |
+| Shaping Stone, Reinforcement Stone, Reforging Stone | 0.2262% each |
+| Stripping Stone, Alien Gem | 0.1131% each |
+| Tempering Stone | 0.0905% |
+| Edict Stone, Penance Stone, Celestial Fragment, Sealed Gem, Infusion Gem, Charged Gem | 0.0566% each |
+| Ascension Stone | 0.0226% |
+| [Rune Gem, Sanctification Gem, Omen of Fate, or Celestial Mirror](monster-drops.md#currency-drops) | 0.0113% combined |
 
-These are relative weights, not percentages; servers can change both the pool and overall multiplier. A Charged Gem pool result selects one of Charged Obsidian, Amethyst, Lapis Lazuli, Ruby, or Emerald equally.
+Luck of the Sea increases your chance of catching a Runeforged reward. The five [Charged Gems](../equipment/infused-gems.md) are equally likely.
 
-## Weapon Rewards
+## When you catch an iron weapon
 
 Weapons are selected equally from Iron Sword, Iron Axe, Iron Rapier, Iron Dagger, Iron Greatsword, and Iron Scythe.
 
-- A Rare weapon generates Rare quality and matching main affixes.
-- An Alien Iron weapon is obtained directly as Alien equipment.
-- Either has a `1%` chance to become Rune-Cursed and may also become a special weapon variant or carry one Sealed Affix.
-- A Charged Gem modification has a separate `1%` total chance and is mutually exclusive with the Rune-Cursed result.
+- Each iron weapon you catch has a 1% chance to be [Rune-Cursed](../equipment/rune-cursed-weapons.md).
+- Of the remaining iron weapons, 80% are Rare and 20% are [Alien](../equipment/alien-orb.md). Fished weapons can also be [special variants](../equipment/special-weapon-variants.md).
+- Rare and Alien weapons have a 0.5% chance to come with a [Charged Gem modification](../equipment/infused-gems.md).

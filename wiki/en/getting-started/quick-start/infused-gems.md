@@ -1,15 +1,18 @@
 # Charged Gem Modifications
 
-Five Charged Gems modify main affixes before an equipment build is completed.
+Charged Gems have two uses. You can permanently modify an existing weapon or craft a new Gem Weapon.
 
-| Gem | Modification effect | Rare-or-higher main-affix limit |
-| --- | --- | ---: |
-| Charged Obsidian | Main-affix effects `-10%` | 6 |
-| Charged Amethyst | Top main affix `+100%` | 4 |
-| Charged Lapis Lazuli | Non-T0 main-affix maximum `+33%` | 4 |
-| Charged Ruby | Main-affix flat damage and damage reduction `+75%` | 4 |
-| Charged Emerald | Blessing, Shelter, and Slayer `+75%` | 4 |
+## Modifying an Existing Weapon
 
-Place one ordinary Infusion Gem in the center and eight matching raw materials around it. Affixable Common or Magic weapons and armor can carry one modification at a time. Reforging removes it so you can choose again. [Gem Weapons](../../equipment/infused-gems.md#gem-weapons) already have an inherent affix and cannot be modified with a gem.
+A Charged Ruby, for example, converts all of a weapon’s elemental damage to Fire and grants 15% more Fire Damage.
 
-[See complete effects, crafting materials, and related rules](../../equipment/infused-gems.md)
+Each weapon can take one permanent modification. It uses no main affix slot. Modified weapons cannot be reforged or transmuted.
+
+## Gem Weapons
+
+A Charged Ruby Sword deals Fire as its base damage and has an innate bonus to damage over time. Gem Weapons keep their family’s Weapon Skill and cannot be modified with Charged Gems.
+
+## Full Documentation
+
+- [Charged Gem effects](../../equipment/infused-gems.md)
+- [Gem Weapons and their inherent traits](../../equipment/infused-gems.md#gem-weapons)

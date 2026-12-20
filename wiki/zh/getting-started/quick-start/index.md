@@ -9,10 +9,10 @@
 | 1 | [武器与战技](weapons.md) | 四种新增武器、武器战技与副手攻击 |
 | 2 | [世界与战斗](world-and-combat.md) | 怪物等级、元素、抗性与精英怪 |
 | 3 | [装备锻造](equipment-forging.md) | 魔法/稀有装备、主要词条、材质升阶 |
-| 4 | [充能宝石改造](infused-gems.md) | 五种宝石的用途、词条上限与合成方式 |
-| 5 | [特殊武器系统](special-weapons.md) | 符文诅咒、质变与特殊武器变体 |
-| 6 | [诅咒与灌注](curses-and-infusion.md) | 诅咒类型、异化和灌注循环 |
-| 7 | [传说与天界锻造](legendary-and-celestial.md) | 传说装备、主要词条 T0、精造与天界通货 |
+| 4 | [充能宝石改造](infused-gems.md) | 改造已有武器或直接合成宝石武器 |
+| 5 | [特殊武器系统](special-weapons.md) | 符文诅咒、质变、变体与卓越武器 |
+| 6 | [诅咒与灌注](curses-and-infusion.md) | 诅咒类型、异化和刷新灌注词条 |
+| 7 | [传说与天界锻造](legendary-and-celestial.md) | 传说与神话装备、主要词条 T0、精造、天界锻造、圣化与镜像 |
 
 ## 数据查询
 
@@ -20,5 +20,5 @@
 
 - [全武器词条表](../../reference/weapon-affixes.md)
 - [全护甲词条表](../../reference/armor-affixes.md)
-- [装备通货速查](../../reference/currencies.md)
+- [符文石与宝石速查](../../reference/currencies.md)
 - [玩家指令](../../reference/commands.md)

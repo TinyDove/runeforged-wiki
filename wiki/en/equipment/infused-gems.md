@@ -1,71 +1,74 @@
 # Charged Gems & Gem Weapons
 
-Charged Obsidian, Charged Amethyst, Charged Lapis Lazuli, Charged Ruby, and Charged Emerald can modify ordinary equipment or craft matching Charged Gem Weapons.
+Use one Charged Gem to modify an existing weapon permanently, or use Charged Gems in place of minerals to craft a Gem Weapon.
 
-## Gem Modification
+## Modifying a Weapon
 
-### Crafting and Use
+Place a weapon and a Charged Gem anywhere in the crafting grid. You can modify weapons that can have affixes, including Cursed weapons. Transmuted weapons, Gem Weapons, Rune-Cursed Weapons, and Mirrored weapons are excluded.
 
-Each Charged Gem uses a shaped `3×3` recipe. Place one ordinary Infusion Gem in the center and eight matching materials around it.
+**Each weapon can take one permanent modification.** It uses no main affix slot.
 
-| Result | Outer material | Main-affix effect | Rare-or-higher main-affix limit |
-| --- | --- | --- | ---: |
-| Charged Obsidian | Obsidian | Main-affix effects `-10%` | 6 |
-| Charged Amethyst | Amethyst Shard | Top main affix `+100%` | 4 |
-| Charged Lapis Lazuli | Lapis Lazuli | Non-T0 main-affix maximum `+33%` | 4 |
-| Charged Ruby | Redstone Dust | Main-affix flat damage and damage reduction `+75%`; only the flat part of compound damage is increased | 4 |
-| Charged Emerald | Emerald | Blessing, Shelter, and Slayer main affixes `+75%` | 4 |
+Modified weapons cannot be reforged with either type of Reforging Stone or transmuted. To repair one modified weapon with another, both must have the same modification.
 
-Combine an affixable Common or Magic weapon or armor piece with one Charged Gem in a crafting grid. Each item can carry one modification at a time. To switch gems, remove the old modification with a [Reforging Stone](currency-workflow.md#reforging-stone). [Gem Weapons](#gem-weapons) have inherent affixes and cannot receive this modification.
+| Charged Gem | Effect on an existing weapon |
+| --- | --- |
+| Charged Obsidian | The same regular affix can appear twice |
+| Charged Amethyst | New main affixes can include the gem affixes below |
+| Charged Lapis Lazuli | Any regular affix available to this weapon can become its Infusion Affix |
+| Charged Ruby | Combines all elemental damage into Fire, then deals 15% more Fire damage |
+| Charged Emerald | Removes conflicts between Blessings and with other affixes. All Blessings whose conditions are met can apply together |
 
-The limits in the table apply from Rare quality onward. Magic equipment is capped at three main affixes and becomes Rare upon reaching four.
+For example, a hit deals 30 Fire damage and 20 Frost damage. A Charged Ruby combines them into `(30 + 20) × 1.15 = 57.5` Fire damage.
 
-### Value Rules
+### Amethyst Gem Affixes {#gem-affixes}
 
-Charged Gems affect main affixes. Fixed, sealed, Infusion, and curse-area affixes are unaffected. Lapis Lazuli raises the maximum value while preserving the original Tier and roll. For example, a maximum roll of `100` becomes `133`, while a minimum roll stays unchanged.
+Each gem affix takes one main affix slot and rolls only at T2 or T1. Several different gem affixes can appear on one weapon.
 
-Amethyst improves the top main affix. With no main affix present, it improves the independent Legendary Affix.
+| Gem affix | T2 | T1 |
+| --- | --- | --- |
+| More damage for 4 seconds after taking damage | 15%–25% | 25%–40% |
+| Critical strike chance / damage | +15%–20% / +30%–40% | +20%–25% / +40%–50% |
+| Bonus to the first main affix (skips this affix) | +50%–75% | +75%–100% |
+| More damage over time | 75%–100% | 100%–150% |
+| Chance to recover 1 life on hit | 50%–100% | 100%–150% |
 
-Masterwork multiplies the value after the gem modifier is resolved.
+- Taking damage again refreshes the 4-second duration. The critical damage bonus is twice the chance bonus on the same affix.
+- Damage over time includes burning and [Frostbite](../combat/elements-and-resistances.md#chill).
+- At 130% chance to recover life on hit, you recover 1 life with a 30% chance to recover another. A sweep that hits several targets or a volley of projectiles counts as one attack.
 
-### Other Equipment Systems
+## Crafting and Finding Charged Gems
 
-- Applying a gem modification replaces an existing Weapon Transmutation.
-- A modified weapon cannot be Transmuted or used as the base for a Rune-Cursed recipe while the modification remains.
-- Ascension and Alienation remain available. New main affixes respect the modified capacity.
-- Ordinary and Celestial Reforging remove the gem modification, after which another gem or Transmutation can be applied.
-- Repair preserves the modification. Combining items for repair requires matching gems, or a gem modification on only one of the two items.
-- A modified item uses the mineral's name prefix and color; special qualities keep their quality color.
+Place one ordinary Infusion Gem in the center of the crafting table and fill all eight outer slots with the same material.
 
-### Obtaining
+| Result | Outer material |
+| --- | --- |
+| Charged Obsidian | Obsidian |
+| Charged Amethyst | Amethyst Shard |
+| Charged Lapis Lazuli | Lapis Lazuli |
+| Charged Ruby | Redstone Dust |
+| Charged Emerald | Emerald |
 
-Charged Gems can come from monsters, chests, fishing, and Elite bonus rewards. Whenever a Charged Gem reward is selected, all five gems are equally likely. See [Monster Drops](../obtaining/monster-drops.md), [Chests & Trades](../obtaining/chests-and-trades.md), [Fishing](../obtaining/fishing.md), and [Elite Monsters](../monsters/elites.md) for source-specific chances and reward tables.
+Charged Gems also come from [monster drops](../obtaining/monster-drops.md), [bonus Elite rewards](../monsters/elites.md), [chests](../obtaining/chests-and-trades.md), and [fishing](../obtaining/fishing.md). Each gem is equally likely.
 
-## Normal and Charged Gem Weapons { #gem-weapons }
+Eligible weapons from monster drops, chests, fishing, or [trades](../obtaining/chests-and-trades.md) have a `0.5%` chance to come with a modification.
 
-Each of the five gems has a Sword, Axe, Spear, Dagger, Rapier, Greatsword, and Scythe in both Normal and Charged tiers, for 70 weapons in total. Both tiers retain their Weapon Family abilities and actions.
+## Normal and Charged Gem Weapons {#gem-weapons}
 
-| Tier | Crafting material | [Base attack stats](../reference/weapon-base-stats.md) for the same family | Base durability |
+Each gem can make a Sword, Axe, Spear, Dagger, Rapier, Greatsword, or Scythe. Each family has Normal and Charged versions. Both versions share an inherent effect and keep their family’s skill.
+
+| Gem | Normal material | Base damage | Inherent effect on both versions |
 | --- | --- | --- | --- |
-| Normal | Obsidian, Block of Amethyst, Block of Lapis Lazuli, Block of Redstone, or Block of Emerald | Copper | Copper, or Diamond for Obsidian weapons |
-| Charged | Matching Charged Gem | Diamond | Diamond, or twice Diamond for Obsidian weapons |
+| Obsidian | Obsidian | Physical | 10% more damage for 4 seconds after taking damage |
+| Amethyst | Block of Amethyst | Lightning | +5% critical strike chance and +15% critical strike damage |
+| Lapis Lazuli | Block of Lapis Lazuli | Frost | +25% effect of the first main affix |
+| Ruby | Block of Redstone | Fire | 50% more damage over time |
+| Emerald | Block of Emerald | Holy | 25% chance to recover 1 life on hit |
 
-For example, craft a Ruby Sword with two Blocks of Redstone and one stick, or a Charged Ruby Sword with two Charged Rubies and one stick. Hold the weapon in your main hand and run [`/rf dps`](../reference/commands.md) to see its panel damage and rating.
+Use the matching Charged Gem in place of each material in the table for the Charged version. For example, a Ruby Sword takes 2 Blocks of Redstone and 1 Stick. A Charged Ruby Sword takes 2 Charged Rubies and 1 Stick.
 
-| Gem | Native damage | Normal inherent affix | Charged inherent affix |
+| Version | [Base attack stats](../reference/weapon-base-stats.md) in the same family | Durability | Obsidian durability |
 | --- | --- | --- | --- |
-| Obsidian | Physical | Adds one T3 main affix when the normal main-affix area is full | Adds one T3 main affix when the normal main-affix area is full |
-| Amethyst | Lightning | Top main affix `+10%` | Top main affix `+15%` |
-| Lapis Lazuli | Frost | Non-T0 main-affix maximum `+3%` | Non-T0 main-affix maximum `+6%` |
-| Ruby | Fire | Main-affix flat damage and damage reduction `+6%` | Main-affix flat damage and damage reduction `+12%` |
-| Emerald | Holy | Blessing, Shelter, and Slayer `+6%` | Blessing, Shelter, and Slayer `+12%` |
+| Normal | Copper | Copper | Diamond |
+| Charged | Diamond | Diamond | Twice Diamond |
 
-Both tiers can use quality-forging currency such as Shaping, Reinforcement, Tempering, and Ascension Stones. Once they have main affixes, they can also be Reforged while preserving the inherent affix.
-
-A Common, unenchanted blank Gem Weapon can serve as a Rune-Cursed Weapon base; the result preserves its inherent affix and native damage.
-
-Gem Weapons follow their inherent progression route; Transmutation, another gem modification, and Material Upgrade do not apply.
-
-An Obsidian weapon gains a sixth T3 main affix when its first five slots are full. It avoids the `-10%` penalty of a Charged Obsidian modification. As long as six main affixes remain, rerolls keep at least one main affix at exactly T3. The other four Gem Weapon materials keep five main-affix slots at Rare quality and above.
-
-An elemental Gem Weapon's base damage uses the native element shown in the table and benefits from matching Elemental Damage, Elemental Resistance Penetration, and Elemental-to-Physical effects.
+The inherent effects of Gem Weapons take no main affix slot and survive Reforging. Neither version accepts Material Upgrades, Transmutation, Charged Gem modifications, or Rune-Cursed crafting.

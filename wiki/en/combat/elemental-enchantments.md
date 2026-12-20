@@ -1,6 +1,6 @@
 # Elemental Enchantments
 
-Runeforged adds Fire, Low Temperature, Lightning, and Holy weapon Enchantments. Each adds matching Elemental Damage on hit and uses the same level progression.
+Runeforged adds Fire, Frost, Lightning, and Holy weapon Enchantments. Each adds matching Elemental Damage on hit and uses the same level progression.
 
 ## Levels and Damage
 
@@ -20,9 +20,9 @@ Enchantment damage still passes through Elemental Armor and the matching Resista
 
 | Enchantment | Added Damage | Matching On-Hit Effect |
 | --- | --- | --- |
-| Fire | Fire Damage | Stacks burning; burning lowers Frost and Physical Resistance |
-| Low Temperature | Frost Damage | Slows and lowers Fire and Frost Resistance; can suppress certain monster abilities |
-| Lightning | Lightning Damage | Can trigger an extra lightning strike and lower all Elemental and Physical Resistance |
+| Fire | Fire Damage | Stacks burning. Burning reduces Frost Resistance by 25% and causes the target to take 10% more Physical Damage. |
+| Frost | Frost Damage | Builds [Chill](elements-and-resistances.md#chill), lowers Fire and Frost resistance, and triggers Frostbite at full freeze |
+| Lightning | Lightning Damage | Can trigger an extra lightning strike. Affected targets have -15% to all Elemental Resistances and take 15% more Physical Damage. |
 | Holy | Holy Damage | Can restore Health and briefly raise the attacker's all-Element Resistance |
 
 See [Elements, Resistances & Status Effects](elements-and-resistances.md) for exact weaknesses, Resistances, durations, and proc chances.
@@ -35,15 +35,15 @@ See [Elements, Resistances & Status Effects](elements-and-resistances.md) for ex
 - The four Runeforged Elemental Enchantments are mutually exclusive; one weapon can carry only one of them.
 - Cursed equipment cannot use the ordinary enchanting process.
 
-## Elemental Affix Conflicts
+## Which affixes block enchantments? {#conflicts}
 
-When the Enchanting Table or Anvil tries to add an Enchantment to a weapon that already has Affixes, the following opposing relationships filter or reject that Enchantment application:
+If a weapon has an affix on the right, the Enchanting Table won't offer the corresponding enchantment on the left. An Anvil cannot apply it either.
 
-| Enchantment Side | Conflicting Weapon-Affix Side |
+| Enchantment to add | Conflicting affixes already on the weapon |
 | --- | --- |
-| Fire; vanilla Fire Aspect; vanilla Flame | Frost flat damage, Frost Compound Damage, Physical as Frost |
-| Low Temperature | Fire flat damage, Fire Compound Damage, Physical as Fire |
-| Lightning | Holy flat damage, Holy Compound Damage, Physical as Holy |
-| Holy | Lightning flat damage, Lightning Compound Damage, Physical as Lightning |
+| Fire; vanilla Fire Aspect; vanilla Flame | Frost flat damage, Frost Compound Damage, Physical converted to Frost, Physical as extra Frost |
+| Frost | Fire flat damage, Fire Compound Damage, Physical converted to Fire, Physical as extra Fire |
+| Lightning | Holy flat damage, Holy Compound Damage, Physical converted to Holy, Physical as extra Holy |
+| Holy | Lightning flat damage, Lightning Compound Damage, Physical converted to Lightning, Physical as extra Lightning |
 
-Matching elements can coexist. For example, existing Fire flat damage does not block Fire; existing Frost-side Affixes do.
+Matching elements can coexist. For example, flat Fire Damage allows the Fire enchantment, while flat Frost Damage blocks it.

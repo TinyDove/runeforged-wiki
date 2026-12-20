@@ -2,19 +2,19 @@
 
 ## Cursed Equipment
 
-Cursed equipment cannot use ordinary forging currency, enchanting, or repair. Directly obtained Cursed equipment generally contains main affixes, extra curse-area affixes, and one negative curse; Alien and Rune-Cursed equipment use their own structures.
+Cursed equipment can no longer be forged in the usual ways, enchanted, or repaired. Cursed items found as loot usually have main affixes, additional curse-area affixes, and a negative curse.
 
-A Sealed Gem turns Rare equipment into Cursed equipment. A Celestial Sealed Gem creates a stronger curse area on Rare equipment or reshapes the curse area and negative curse on Cursed equipment.
+A Sealed Gem turns Rare equipment into Cursed equipment. A Celestial Sealed Gem creates a stronger curse area on Rare equipment or reshapes the curse area and negative curse on ordinary Cursed equipment. Alien and Rune-Cursed items are excluded.
 
 ## Alienation
 
-Alienation preserves the item itself and applies several random changes. It may add or replace main affixes, change a Tier, reroll values, distort a highest-Tier affix, empower Infusion, or add an Alien-specific effect. A random change may also preserve the current affix state.
+An Alien Gem makes an item Cursed and restores its durability. Alienation can add, replace, or weaken affixes, or leave them unchanged. A regular Alien Gem applies one change. A Celestial Alien Gem applies two in succession.
 
 ## Infusion
 
-Non-Common equipment can accumulate Infusion Value from kills. At 100%, it receives a separate Infusion Affix; weapons normally receive T2 and armor T3.
+Killing monsters builds up Infusion Value on weapons and armor. At 100%, the item automatically gains its first Infusion Affix. When it reaches 100% again, you can use an Infusion Gem to replace that affix.
 
-Cursed and Alien equipment stops after its first Infusion Affix. Nature Rune-Cursed Weapons can repeat the cycle.
+Common and Mirrored items cannot be infused. Cursed items can only be infused once, except for Nature Rune-Cursed Weapons. You can use an Infusion Gem on those at any time.
 
 ## Full Documentation
 

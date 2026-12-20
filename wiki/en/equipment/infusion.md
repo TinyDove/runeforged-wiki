@@ -1,14 +1,43 @@
 # Infusion
 
-Magic, Rare, Legendary, Mythic, and Cursed equipment can gain Infusion Value. At `100%`, the item gains an Infusion Affix independent of main-affix capacity.
+Infusion grants a weapon or piece of armor an extra affix without using a main affix slot. Common and [Mirrored items](currency-workflow.md#mirror) cannot be infused.
 
-## Gaining Infusion Value
+When you kill a monster, the weapon that dealt the killing blow and the eligible armor you are wearing gain Infusion Value.
 
-When a player kills a monster, the killing weapon and eligible worn armor gain Infusion Value.
+## Reaching 100%
+
+- **First Infusion** — The item automatically gains an Infusion Affix and progress resets to zero.
+- **Later Infusions** — Progress stops at 100%. Craft the item with an Infusion Gem to replace its Infusion Affix and reset progress.
+
+## Infusion Gems
+
+| Gem | Effect |
+| --- | --- |
+| Infusion Gem | Adds 25–100 Infusion Value below full progress. Replaces an existing affix at 100% |
+| Celestial Infusion Gem | Grants or replaces an Infusion Affix at any progress and favors higher values |
+
+Cursed items, including Alien equipment, can only be infused once. [Nature Rune-Cursed Weapons](rune-cursed-weapons.md) are the exception. You can use an Infusion Gem to gain or replace their affix at any time, without building up progress.
+
+## Infusion Capacity
+
+| Material | First Infusion (weapon) | First Infusion (armor) |
+| --- | ---: | ---: |
+| Wood, Stone | 100 | — |
+| Leather, Chainmail | — | 50 |
+| Gold | 100 | 50 |
+| Copper, Iron | 200 | 100 |
+| Diamond, Netherite | 400 | 200 |
+| Other materials | 200 | 100 |
+
+Cursed weapons need half the listed points for their first Infusion. On items that allow repeated Infusions, each subsequent Infusion costs half as many points as the first.
+
+## How much progress does a kill give?
+
+The killing weapon gets a full share. Eligible equipped armor pieces split a second share evenly. Higher monster levels and more Elite Affixes increase the amount.
 
 `Base Value = (1 + Monster Level × 0.02) × (1 + Elite Affix count)`
 
-Each receiving item then rolls its own `0.5–1.5` multiplier. The weapon receives the full Base Value; all eligible worn armor pieces split the Base Value evenly before their individual random multipliers.
+Each item's gain varies from 50% to 150% of its share. Where the monster came from also affects the result.
 
 | Monster source | Multiplier |
 | --- | ---: |
@@ -18,58 +47,26 @@ Each receiving item then rolls its own `0.5–1.5` multiplier. The weapon receiv
 | Split small Slime, Vex, Endermite, or Silverfish | 5% |
 | Summoning Aura reinforcement | 0% |
 
-## Infusion Capacity
-
-| Material | Base weapon capacity |
-| --- | ---: |
-| Wood, Stone, Gold | 100 |
-| Copper, Iron | 200 |
-| Diamond, Netherite | 400 |
-| Other eligible weapons | 200 |
-
-- Armor capacity is `50%` of the matching material's base capacity.
-- A Cursed item's first Infusion requires `50%` of base weapon capacity.
-- After an item already has an Infusion Affix, its next cycle requires `50%` capacity.
-- Nature Rune-Cursed Weapons use full weapon capacity and support repeated cycles.
-
-For example, an Iron weapon requires `200`, Iron armor `100`, and a Cursed Iron weapon `100`. Iron armor preparing a reroll after gaining an Infusion Affix requires `50`.
-
-## At 100%
-
-- No Infusion Affix: the first affix is created immediately and progress returns to `0%`.
-- Existing Infusion Affix: progress remains at `100%`, ready for reinfusion.
-- Using an Infusion Gem at `100%` replaces the affix and clears progress.
-- Cursed and Alien equipment ends after its first Infusion Affix and cannot accumulate or reroll again.
-- Nature Rune-Cursed Weapons can keep accumulating, reroll at `100%`, or use an Infusion Gem directly.
-
-Generated Cursed equipment may begin with `0–75%` Infusion Value.
-
-## Infusion Gems
-
-| Currency | Effect |
-| --- | --- |
-| Infusion Gem | Adds `25–100` Infusion Value while incomplete; rerolls at `100%`; directly infuses a Nature Rune-Cursed Weapon and rolls the chosen affix's value three times, keeping the best |
-| Celestial Infusion Gem | Creates an Infusion Affix regardless of progress; chooses the affix once and rolls its value three times, keeping the best |
-
-A Celestial Infusion Gem cannot unlock a Cursed item whose one infusion is already complete.
-
 ## Weapon Infusion Affixes
 
-Weapon Infusion Affixes are T2.
+The weapon type and its existing affixes determine which Infusion Affixes are available.
 
 | Group | Candidates |
 | --- | --- |
-| Damage | Physical Damage; eligible Fire, Frost, Lightning, or Holy Damage |
+| Damage | Physical, Fire, Frost, Lightning, Holy |
 | General attack | Attack Speed, Critical Strike Chance, Elemental Resistance Penetration, Armor Penetration |
-| Melee special | Leap Attack Damage, Dash Attack Damage, Weapon Skill Damage, Sweeping Damage |
+| Melee special | Leap Attack Damage, Dash Attack Damage, Weapon Skill Damage, Extra Sweep |
 | Ranged | Ammo Conservation, Bow Draw Speed, Crossbow Charge Speed, Multishot, Long-Range Damage |
 | Slayer | Undead Slayer, Human Slayer, Giant Slayer |
 | Blessing | Blessing of the Sun, Blessing of Shadows, Blessing of Storms, Blessing of Otherworlds |
 
 If the weapon already has elemental flat or compound damage, elemental infusion selects only the element with the highest existing flat total. With no elemental damage, all four elements are candidates. Greatswords may receive Attack Speed through Infusion.
 
-Selection weight is assigned by category: Slayers occupy one category and Blessings another. After selecting a category, one eligible affix inside it is chosen with equal probability.
+After a [Charged Lapis Lazuli](infused-gems.md) modification, every regular affix available to the weapon has an equal chance to become its Infusion Affix.
 
 ## Armor Infusion Affixes
 
-Armor Infusion Affixes are T3. Candidates are Max Health, Armor, Armor Toughness, Melee/Projectile/Explosion/Fire Damage Reduction, the four Shelters, and Knockback Resistance.
+- Max Health, Armor, Armor Toughness
+- Melee, Projectile, Explosion, and Fire Damage Reduction
+- Shelter of the Sun, Shelter of Shadows, Shelter of Storms, Shelter of Otherworlds
+- Knockback Resistance

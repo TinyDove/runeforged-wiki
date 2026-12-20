@@ -1,10 +1,12 @@
 # Weapon Base Stats
 
-This page covers the seven standard material Weapon Families—Sword, Axe, Spear, Dagger, Rapier, Greatsword, and Scythe—before Quality, Affixes, Transmutation, Variants, Enchantments, or other Runeforged modifiers. Bows, Crossbows, Tridents, and Maces retain their own vanilla base stats and are outside this material-family matrix.
+The table shows base stats for Swords, Axes, Spears, Daggers, Rapiers, Greatswords, and Scythes before affixes, enchantments, or other bonuses. Bows, Crossbows, Tridents, and Maces use their vanilla base stats.
+
+For [Gem Weapons](../equipment/infused-gems.md#gem-weapons), look up the same family under Copper for the regular grade or Diamond for the Charged grade. Obsidian weapons have Diamond durability at regular grade and twice Diamond durability at Charged grade.
 
 Each cell uses `Attack Damage / Attacks per Second / Durability`. Attack Damage is the complete base value shown by the item. More attacks per second means less time is required for a fully charged attack.
 
-## Base Stats by Material
+## Weapon Base Stats by Material
 
 | Material | Sword | Axe | Spear | Dagger | Rapier | Greatsword | Scythe |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,7 +22,7 @@ Dagger base durability is `75%` of the material's standard durability, rounded t
 
 Spears use individual attack durations. Their attacks-per-second values are `1 / attack duration`, displayed to two decimal places.
 
-## Flat-Damage Coefficients
+## Flat-Damage Coefficients {#flat-damage-coefficients}
 
 The flat-damage coefficient applies only to Physical/Elemental flat-damage Affixes and the flat portion of Compound Damage. It does not change percentage damage, the percentage portion of Compound Damage, Tier, or Affix count, and it does not scale Elemental Enchantment damage or fixed flat damage supplied directly by a Variant.
 

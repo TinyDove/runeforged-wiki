@@ -8,115 +8,82 @@ Runeforged groups chests into T3, T2, and T1 reward tiers.
 - **T2:** Desert Pyramid, Stronghold, Nether Fortress, Woodland Mansion, ordinary Trial Chamber rewards.
 - **T3:** Mineshaft, village houses, Ruined Portal, and lower-tier shipwreck/ocean-ruin chests.
 
-Chest weapons and armor can generate Runeforged quality and affixes. Sword rewards have a `60%` chance to become a mod weapon family. A blank weapon has a `1%` chance to become Rune-Cursed, and a generated weapon may carry one Sealed fixed Affix. Eligible equipment also has a `1%` total chance to carry one of the five Charged Gem modifications; gem modification and Rune-Cursed generation are mutually exclusive results.
+## Rune Stones and Gems in Chests
 
-## T3 Rewards
+T1 chests guarantee one Tempering Stone. T2 chests guarantee either 2–4 Shaping Stones or 2–4 Reinforcement Stones. The table shows the chance per chest of finding each item in addition to the guaranteed rewards. Each reward gives one item unless indicated otherwise.
 
-Independent currency chances:
+| Item | T3 | T2 | T1 |
+| --- | ---: | ---: | ---: |
+| Shaping Stone | 12% | 24% | 48% (2–4) |
+| Reinforcement Stone | 12% | 24% | 48% (2–4) |
+| Tempering Stone | 3% | 12% | 32% |
+| Reforging Stone | 1% | 6% | 12% |
+| Stripping Stone | 1% | 6% | 12% |
+| Alien Gem | 2% | 12% | 24% |
+| Penance Stone, Celestial Fragment, Edict Stone, Sealed Gem, Infusion Gem, [Charged Gem](../equipment/infused-gems.md) | ≈0.0231% each | ≈0.546% each | ≈1.544% each |
+| Ascension Stone | ≈0.0115% | ≈0.0231% | ≈0.522% |
+| [Rune Gem, Sanctification Gem, Omen of Fate, or Celestial Mirror](monster-drops.md#currency-drops) | — | — | ≈0.261% combined |
 
-- Shaping Stone `12%`
-- Reinforcement Stone `12%`
-- Tempering Stone `3%`
-- Reforging Stone `1%`
-- Stripping Stone `1%`
-- Alien Gem `2%`
+All five [Charged Gems](../equipment/infused-gems.md) are equally likely.
 
-Ultra-rare pool: `0.15%` total trigger chance. Penance Stone, Celestial Fragment, Edict Stone, Sealed Gem, Infusion Gem, and the Charged Gem pool each have weight 40; Ascension Stone has weight 20.
+## Chest equipment
 
-Extra equipment: `10%` chance, with 80% Magic / 20% Rare quality; another `20%` chance for that item to generate Cursed.
+A sword in a chest has a 60% chance to become a mod weapon.
 
-## T2 Rewards
+Some chests can contain an extra weapon or piece of armor from that chest type’s vanilla loot table. The chance is 10% for T3 chests, 20% for T2, and 35% for T1.
 
-Guaranteed group: either `2–4` Shaping Stones or `2–4` Reinforcement Stones.
+The table shows the quality chances for weapons and armor in chests, excluding Rune-Cursed weapons.
 
-Independent currency chances:
+| Tier | Magic | Rare | Legendary | Cursed |
+| --- | ---: | ---: | ---: | ---: |
+| T3 | 64% | 16% | — | 20% |
+| T2 | 40% | 40% | — | 20% |
+| T1 | — | 76% | 4% | 20% |
 
-- Shaping Stone `24%`
-- Reinforcement Stone `24%`
-- Tempering Stone `12%`
-- Reforging Stone `6%`
-- Stripping Stone `6%`
-- Alien Gem `12%`
-- Penance Stone `0.5%`
-- Celestial Fragment `0.5%`
-- Edict Stone `0.5%`
-- Sealed Gem `0.5%`
-- Infusion Gem `0.5%`
-- Charged Gem pool `0.5%`
+Swords, Axes, Spears, Daggers, Rapiers, Greatswords, and Scythes have a 1% chance to be [Rune-Cursed](../equipment/rune-cursed-weapons.md#families). Eligible weapons without a Rune Curse have a 0.5% chance to come with a [Charged Gem modification](../equipment/infused-gems.md).
 
-Ultra-rare pool: `0.3%` total trigger chance, with the same six weight-40 entries and one weight-20 Ascension Stone entry as T3.
+## Villager Trades
 
-Extra equipment: `20%` chance, with 50% Magic / 50% Rare quality; another `20%` chance for that item to generate Cursed.
+At each listed level a villager can add at most one extra offer. The chances are per villager reaching that level. Prices are in Emeralds per item.
 
-## T1 Rewards
-
-Guaranteed: one Tempering Stone.
-
-Independent currency chances:
-
-- Shaping Stone `48%`, quantity `2–4`
-- Reinforcement Stone `48%`, quantity `2–4`
-- Tempering Stone `32%`
-- Reforging Stone `12%`
-- Stripping Stone `12%`
-- Alien Gem `24%`
-- Penance Stone `1.5%`
-- Celestial Fragment `1.5%`
-- Edict Stone `1.5%`
-- Sealed Gem `1.5%`
-- Infusion Gem `1.5%`
-- Charged Gem pool `1.5%`
-- Ascension Stone `0.5%`
-
-Ultra-rare pool: `0.3%` total trigger chance, with the same six weight-40 entries and one weight-20 Ascension Stone entry.
-
-Every Charged Gem pool success selects one of Charged Obsidian, Amethyst, Lapis Lazuli, Ruby, or Emerald equally.
-
-Extra equipment: `35%` chance, with 95% Rare / 5% Legendary quality; another `20%` chance for that item to generate Cursed.
-
-## Extra Weapon Rewards
-
-Some chests can contain one additional Runeforged weapon selected for that chest. It can become a mod weapon, Rune-Cursed Weapon, or an item with a Sealed Affix or one of the five Charged Gem modifications, and uses the chest tier's quality rules. Rune-Cursed generation and gem modification are mutually exclusive.
-
-## Villager Currency Trades
-
-| Profession and level | Offer chance | Pool weights |
-| --- | ---: | --- |
-| Weaponsmith 1 | `50%` | Shaping 50 / Reinforcement 30 / Reforging 20 |
-| Fletcher 2 | `50%` | Shaping 40 / Reinforcement 40 / Reforging 20 |
-| Toolsmith 3 | `32%` | Reinforcement 40 / Tempering 25 / Stripping 15 / Reforging 20 |
-| Armorer 4 | `30%` | Tempering 60 / Stripping 40 |
-| Toolsmith 5 | `18%` | Alien 34 / Sealed 33 / Infusion 33 |
-| Cleric 5 | `18%` | Penance 50 / Edict 50 |
-
-Default Emerald prices:
-
-| Currency | Price |
-| --- | ---: |
-| Shaping Stone, Reinforcement Stone | 2 |
-| Reforging Stone | 3 |
-| Tempering Stone, Stripping Stone, Alien Gem | 4 |
-| Sealed Gem, Infusion Gem, Penance Stone, Edict Stone | 16 |
-| Celestial Fragment, Ascension Stone | 32 |
+| Profession and level | Item | Offer chance | Emeralds |
+| --- | --- | ---: | ---: |
+| Weaponsmith 1 | Shaping Stone | 25% | 2 |
+| Weaponsmith 1 | Reinforcement Stone | 15% | 2 |
+| Weaponsmith 1 | Reforging Stone | 10% | 3 |
+| Fletcher 2 | Shaping Stone, Reinforcement Stone | 20% each | 2 |
+| Fletcher 2 | Reforging Stone | 10% | 3 |
+| Toolsmith 3 | Reinforcement Stone | 12.8% | 2 |
+| Toolsmith 3 | Tempering Stone | 8% | 4 |
+| Toolsmith 3 | Stripping Stone | 4.8% | 4 |
+| Toolsmith 3 | Reforging Stone | 6.4% | 3 |
+| Armorer 4 | Tempering Stone | 18% | 4 |
+| Armorer 4 | Stripping Stone | 12% | 4 |
+| Toolsmith 5 | Alien Gem | 6.12% | 4 |
+| Toolsmith 5 | Sealed Gem, Infusion Gem | 5.94% each | 16 |
+| Cleric 5 | Penance Stone, Edict Stone | 9% each | 16 |
 
 ## Wandering Trader
 
-| Pool | Chance | Contents |
-| --- | ---: | --- |
-| Low | `100%` | Two Shaping Stones weight 50 / two Reinforcement Stones weight 50; price 3 Emeralds |
-| Mid | `32%` | Tempering Stone 62.5 / Stripping Stone 37.5 |
-| High | `8%` | Alien Gem 34 / Sealed Gem 33 / Infusion Gem 33 |
-| Ultra-rare | `4%` | Penance Stone 40 / Edict Stone 40 / Celestial Fragment 20 |
+Every Wandering Trader sells a pair of Shaping Stones or Reinforcement Stones. Each group can add one offer. Offers from different groups can appear together. Chances are per trader.
 
-Penance and Edict Stones cost 16 Emeralds with three uses. Celestial Fragment costs 32 Emeralds with one use.
+| Group | Items per trade | Offer chance | Emeralds | Uses |
+| --- | --- | ---: | ---: | ---: |
+| Basic | 2 Shaping Stones or 2 Reinforcement Stones | 50% each | 3 | 12 |
+| Intermediate | Tempering Stone | 20% | 4 | 3 |
+| Intermediate | Stripping Stone | 12% | 4 | 3 |
+| Rare | Alien Gem | 2.72% | 4 | 3 |
+| Rare | Sealed Gem or Infusion Gem | 2.64% each | 16 | 3 |
+| Ultra-rare | Penance Stone or Edict Stone | 1.6% each | 16 | 3 |
+| Ultra-rare | Celestial Fragment | 0.8% | 32 | 1 |
 
 ## Merchant Equipment Quality
 
-Affixable equipment obtained from merchants generates with these weights:
+Weapons and armor that can have affixes come in the following qualities when bought from merchants.
 
 - 20% Cursed
 - 50% Magic
 - 27% Rare
 - 3% Legendary
 
-Merchant weapons may become mod weapon families and can receive Cursed, Alien, or Sealed properties. Eligible generated merchant equipment also uses the `1%` total Charged Gem modification chance.
+Merchants can sell mod weapons. Quality and affixes roll when you complete the trade. Eligible weapons have a 0.5% chance to come with a Charged Gem modification.

@@ -8,22 +8,26 @@ Material determines base Attack Damage, base Attack Speed, and durability, so th
 
 Generated monster weapons have a base `10%` variant chance, plus `2.5` percentage points per Elite Affix. Chest and fishing weapon rewards have a `25%` chance.
 
-## Material Reforging
+A variant can also have an [Exceptional effect](exceptional-weapons.md). A normal monster holding a variant in its main hand has double the usual [weapon drop chance](../obtaining/monster-drops.md#weapon-drops).
 
-At a Smithing Table, use a Reforging Stone, a variant weapon, and a higher-tier blank weapon of the same family to transfer the variant to the new material. The new base must be Common and have no affixes, variant, custom name, or enchantments. Cursed variants are ineligible.
+## Material Upgrade
 
-Material order: Wood/Gold → Stone → Copper → Iron → Diamond → Netherite. Runeforged properties and the variant are retained; durability state is recalculated for the new base.
+At a Smithing Table, use a Reforging Stone, a variant weapon, and a higher-tier blank weapon of the same family to transfer the variant to the new material.
+
+For example, an Iron Longsword and a plain Diamond Sword give a Diamond Longsword. It keeps the variant and affixes of the Longsword and takes its remaining durability from the Diamond Sword.
+
+See [Equipment Material Upgrade](material-upgrade.md) for material order and requirements.
 
 ## Swords
 
-Sword family traits are `+5%` Critical Strike Chance and `+15%` Sweeping Damage.
+Sword family traits are `+5%` Critical Strike Chance and `+15%` Extra Sweep.
 
 | Weapon | Replaced family trait | Final fixed traits | Weapon Skill |
 | --- | --- | --- | --- |
-| Sword | — | Critical Strike Chance `+5%`; Sweeping Damage `+15%` | Heavy Strike |
-| Holy Sword | Critical Strike Chance | Sweeping Damage `+15%`; `50%` Physical converted to Holy; final Physical Damage `-50%` | Heavy Strike |
-| Longsword | Critical Strike Chance | Sweeping Damage `+15%`; Attack Range `+0.25`; Base Attack Speed `-0.1` | Sweep |
-| Broadsword | Sweeping Damage | Critical Strike Chance `+5%`; Physical Damage `+1`; Attack Range `-0.25`; Knockback Distance `-25%` | Slash |
+| Sword | — | Critical Strike Chance `+5%`; Extra Sweep `+15%` | Heavy Strike |
+| Holy Sword | Critical Strike Chance | Extra Sweep `+15%`; `50%` Physical converted to Holy; final Physical Damage `-50%` | Heavy Strike |
+| Longsword | Critical Strike Chance | Extra Sweep `+15%`; Attack Range `+0.25`; Base Attack Speed `-0.1` | Sweep |
+| Broadsword | Extra Sweep | Critical Strike Chance `+5%`; Physical Damage `+1`; Attack Range `-0.25`; Knockback Distance `-25%` | Slash |
 
 ## Axes
 
@@ -60,25 +64,25 @@ Rapier family traits are `+0.25` Attack Range, `+0.5` Retreat Distance, and `-50
 
 ## Greatswords
 
-Greatsword family traits are `+15%` Sweeping Damage, `+15%` Leap Attack Damage, and `+25%` Knockback Distance.
+Greatsword family traits are `+15%` Extra Sweep, `+15%` Leap Attack Damage, and `+25%` Knockback Distance.
 
 | Weapon | Replaced family trait | Final fixed traits | Weapon Skill |
 | --- | --- | --- | --- |
-| Greatsword | — | Sweeping Damage `+15%`; Leap Attack Damage `+15%`; Knockback Distance `+25%` | Lion's Slash |
-| Great Blade | Sweeping Damage | Leap Attack Damage `+15%`; Base Attack Speed `+0.2`; Physical Damage `-2`; Knockback Distance `0%`; flat-damage coefficient `-0.10` | Lion's Slash |
-| Wide Greatsword | Leap Attack Damage | Sweeping Damage `+65%`; Knockback Distance `+25%` | Sweep |
-| Two-Handed Greatsword | Sweeping Damage | Leap Attack Damage `+15%`; Knockback Distance `+50%`; Single-Wield Damage `+25%`; Base Attack Speed `-0.1` | Slash |
+| Greatsword | — | Extra Sweep `+15%`; Leap Attack Damage `+15%`; Knockback Distance `+25%` | Lion's Slash |
+| Great Blade | Extra Sweep | Leap Attack Damage `+15%`; Base Attack Speed `+0.2`; Physical Damage `-2`; Knockback Distance `0%`; flat-damage coefficient `-0.10` | Lion's Slash |
+| Wide Greatsword | Leap Attack Damage | Extra Sweep `+65%`; Knockback Distance `+25%` | Sweep |
+| Two-Handed Greatsword | Extra Sweep | Leap Attack Damage `+15%`; Knockback Distance `+50%`; Single-Wield Damage `+25%`; Base Attack Speed `-0.1` | Slash |
 
 ## Scythes
 
-Scythe family traits are `+25%` Sweeping Damage, `+50%` Elemental Damage, and `+25%` Knockback Distance.
+Scythe family traits are `+25%` Extra Sweep, `+50%` Elemental Damage, and `+25%` Knockback Distance.
 
 | Weapon | Replaced family trait | Final fixed traits | Weapon Skill |
 | --- | --- | --- | --- |
-| Scythe | — | Sweeping Damage `+25%`; Elemental Damage `+50%`; Knockback Distance `+25%` | Sweep |
-| Short Scythe | Sweeping Damage | Elemental Damage `+50%`; Knockback Distance `-50%`; Base Attack Speed `+0.2`; Attack Range `-0.5`; Physical flat-damage coefficient `1.00` | Slice |
-| War Scythe | Elemental Damage | Sweeping Damage `+25%`; Knockback Distance `+25%`; Physical Damage `+50%`; Elemental Damage `-50%` | Slash |
-| Great Scythe | Elemental Damage | Sweeping Damage `+25%`; Knockback Distance `+50%`; Attack Range `+1`; Base Attack Speed `-0.2`; flat-damage coefficient `+0.15` | Sweep |
+| Scythe | — | Extra Sweep `+25%`; Elemental Damage `+50%`; Knockback Distance `+25%` | Sweep |
+| Short Scythe | Extra Sweep | Elemental Damage `+50%`; Knockback Distance `-50%`; Base Attack Speed `+0.2`; Attack Range `-0.5`; Physical flat-damage coefficient `1.00` | Slice |
+| War Scythe | Elemental Damage | Extra Sweep `+25%`; Knockback Distance `+25%`; Physical Damage `+50%`; Elemental Damage `-50%` | Slash |
+| Great Scythe | Elemental Damage | Extra Sweep `+25%`; Knockback Distance `+50%`; Attack Range `+1`; Base Attack Speed `-0.2`; flat-damage coefficient `+0.15` | Sweep |
 
 ## Spears
 

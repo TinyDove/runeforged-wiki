@@ -1,51 +1,67 @@
 # Rune-Cursed Weapons
 
-Rune-Cursed Weapons are crafted from a blank weapon and a specified currency. Each archetype has fixed abilities plus additional random affixes.
+Craft a blank weapon with the specified Rune Stones or gems, or use a Rune Gem to preserve the stats of a Rare weapon. Either recipe makes the weapon Cursed and grants the corresponding Rune affix.
 
-## Crafting
+## Archetypes and Eligible Weapons {#families}
 
-Rune-Cursed Weapons use a `3×3` recipe. The two route layouts are:
-
-| Route | Eligible currency | Center slot | Other slots |
-| --- | --- | --- | --- |
-| Five standard routes | Shaping, Reinforcement, Reforging, Stripping, or Tempering Stone | One blank weapon | Eight identical Rune Stones in the outer ring |
-| Three special routes | Alien, Sealed, or Infusion Gem | One blank weapon | Four identical gems in the cardinal slots; corners empty |
-
-Every route also accepts the matching Celestial currency in the same layout. All currency items in one recipe must be either ordinary or Celestial; the two versions cannot be mixed.
-
-### Celestial Rune-Cursed Weapons
-
-Celestial Rune-Cursed Weapons use the matching Celestial currency. The result has Cursed quality, Celestial glint, and a Celestial name prefix. Each archetype uses the Celestial fixed parameters listed below.
-
-Celestial Foundation and Military weapons have two random affixes; the other Celestial archetypes have one.
-
-## Blank Weapon
-
-The center item must be an affixable Common weapon with no enchantments or stored enchantments. A Common weapon carrying only a Sealed fixed affix is still blank. A weapon carrying a [Charged Gem modification](infused-gems.md) is not eligible. A Common, unenchanted blank Gem Weapon—including either the Normal or Charged tier—can be used as the base, preserving its inherent gem affix and native damage. Full durability is not required; the result is fully repaired.
-
-## Eligible Weapon Families
-
-| Archetype | Currency | Eligible weapons |
+| Archetype | Materials for a blank weapon | Eligible weapons |
 | --- | --- | --- |
-| Foundation | Shaping Stone | Sword, Axe, Greatsword, Rapier, Spear |
-| Military | Reinforcement Stone | Sword, Rapier, Dagger, Spear |
-| Molten | Reforging Stone | Axe, Greatsword, Scythe, Spear |
-| Purification | Stripping Stone | Sword, Rapier, Dagger, Scythe, Greatsword |
-| Resonance | Tempering Stone | Sword, Rapier, Dagger, Scythe, Greatsword, Axe |
-| Bloodthirst | Alien Gem | Dagger, Axe, Scythe, Spear |
-| Ancient | Sealed Gem | Sword, Axe, Greatsword, Scythe, Spear |
-| Nature | Infusion Gem | Sword, Dagger, Rapier, Scythe, Spear |
+| Foundation | Shaping Stone × 8 | Sword, Axe, Greatsword, Rapier, Spear |
+| Military | Reinforcement Stone × 8 | Sword, Rapier, Dagger, Spear |
+| Molten | Reforging Stone × 8 | Axe, Greatsword, Scythe, Spear |
+| Purification | Stripping Stone × 8 | Sword, Rapier, Dagger, Scythe, Greatsword |
+| Resonance | Tempering Stone × 8 | Sword, Rapier, Dagger, Scythe, Greatsword, Axe |
+| Bloodthirst | Alien Gem × 4 | Dagger, Axe, Scythe, Spear |
+| Ancient | Sealed Gem × 4 | Sword, Axe, Greatsword, Scythe, Spear |
+| Nature | Infusion Gem × 4 | Sword, Dagger, Rapier, Scythe, Spear |
 
-## Archetype Parameters
+## Crafting with a Blank Weapon
 
-Fixed Tier affixes roll a value inside the listed Tier.
+Place an unenchanted Common weapon with no main affixes or Transmutation in the center of the crafting table. A blank weapon with only a Sealed fixed affix also qualifies. The result has full durability even if the input was damaged.
+
+| Quantity | Layout |
+| --- | --- |
+| 8 Rune Stones | Fill the outer ring with identical stones |
+| 4 gems | Put identical gems above, below, left, and right of the weapon. Leave the corners empty |
+
+To craft a Celestial Rune-Cursed Weapon, use the Celestial version of every Rune Stone or gem in the recipe. You cannot mix ordinary and Celestial materials.
+
+Celestial weapons have higher Tiers on some affixes. Celestial Foundation and Military weapons also gain one extra random affix.
+
+[Gem Weapons and weapons with Charged Gem modifications](infused-gems.md) cannot serve as blank bases.
+
+## Rare Weapons and Rune Gems {#rune-gems}
+
+Combine one eligible Rare weapon from the table above with one matching Rune Gem in the crafting grid. The weapon gains the corresponding Rune affix and keeps its existing affixes, enchantments, Infusion, Masterwork, Transmutation, and gem modification. Conflicts with existing properties prevent crafting. Gem Weapons and Mirrored items are ineligible.
+
+To craft a Rune Gem, place one ordinary Ascension Stone in the center and use the blank weapon layout with ordinary Rune Stones or gems. For example, surround the stone with four Alien Gems in a cross to make a Bloodthirst Rune Gem.
+
+## Rune Affixes
+
+Both blank weapon recipes and Rune Gems on Rare weapons grant the following Rune affixes.
+
+| Archetype | Rune affix effect |
+| --- | --- |
+| Foundation | +2 Physical damage, +10% Physical damage |
+| Military | +20% Single-Wield damage, +20% Dash Attack damage |
+| Molten | 50% Physical converted to Fire, +0.5 attack range |
+| Purification | 50% Physical converted to Holy, recover 2 life on kill |
+| Resonance | +20% elemental damage, 20% Physical converted to one random element |
+| Bloodthirst | +25% critical strike chance, +50% critical strike damage |
+| Ancient | 50% Physical converted to Frost or Lightning, +20% damage of the same element |
+| Nature | 50% Physical converted to the active element, +15% attack speed |
+
+Resonance and Ancient Rune Gems choose a compatible element at random. Nature cycles through Fire, Frost, and Lightning after each attack.
+
+## Additional Affixes from Blank Weapons
+
+The tables below apply only to recipes that use blank weapons. Affixes with a fixed Tier roll a value within that Tier’s range. Random affixes roll at T3, T2, or T1.
 
 ### Foundation
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | Physical Damage `+2`; Physical Damage `+10%` | Physical Damage `+2`; Physical Damage `+10%` |
-| Fixed Tiers | Physical Damage T2; Physical Damage % T3; Max Durability T3 | Physical Damage T1; Physical Damage % T1; Max Durability T2 |
+| Fixed Tiers | Physical Damage T2, Physical Damage % T3, Max Durability T3 | Physical Damage T1, Physical Damage % T1, Max Durability T2 |
 | Random affixes | 1 | 2 |
 
 ### Military
@@ -54,46 +70,39 @@ Main damage is selected from Physical, Fire, Frost, Lightning, or Holy Damage. T
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | Single-Wield Damage `+20%`; Dash Attack Damage `+20%` | Single-Wield Damage `+20%`; Dash Attack Damage `+20%` |
-| Fixed Tiers | Main Damage T2; matching Damage % T3; Critical Strike Chance T3 | Main Damage T1; matching Damage % T2; Critical Strike Chance T2 |
+| Fixed Tiers | Main Damage T2, matching Damage % T3, Critical Strike Chance T3 | Main Damage T1, matching Damage % T2, Critical Strike Chance T2 |
 | Random affixes | 1 | 2 |
 
 ### Molten
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | `50%` Physical converted to Fire; Attack Range `+0.5` | `50%` Physical converted to Fire; Attack Range `+0.5` |
-| Fixed Tiers | Fire Damage T2; Elemental Damage % T3; Fire Compound Damage T3; Knockback Distance T3 | Fire Damage T1; Elemental Damage % T2; Fire Compound Damage T1; Knockback Distance T2 |
+| Fixed Tiers | Fire Damage T2, Elemental Damage % T3, Fire Compound Damage T3, Knockback Distance T3 | Fire Damage T1, Elemental Damage % T2, Fire Compound Damage T1, Knockback Distance T2 |
 | Random affixes | 1 | 1 |
 
 ### Purification
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | `50%` Physical converted to Holy; On-Kill Heal `+2` | `50%` Physical converted to Holy; On-Kill Heal `+2` |
-| Fixed Tiers | Holy Damage T2; Elemental Damage % T3; Undead Slayer T3; Blessing of the Sun T3 | Holy Damage T1; Elemental Damage % T2; Undead Slayer T2; Blessing of the Sun T1 |
+| Fixed Tiers | Holy Damage T2, Elemental Damage % T3, Undead Slayer T3, Blessing of the Sun T3 | Holy Damage T1, Elemental Damage % T2, Undead Slayer T2, Blessing of the Sun T1 |
 | Random affixes | 1 | 1 |
 
 ### Resonance
 
-The two flat-damage elements come from opposite groups: Fire/Frost and Lightning/Holy. One receives fixed `20%` Physical conversion; the other receives a Tiered conversion.
+One flat damage affix grants Fire or Frost, the other Lightning or Holy. For example, if the weapon has Fire and Lightning damage and its Rune affix converts `20%` of Physical Damage to Fire, the other conversion affix converts Physical Damage to Lightning.
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | Elemental Damage `+20%`; one Physical-to-element conversion `20%` | Elemental Damage `+20%`; one Physical-to-element conversion `20%` |
-| Fixed Tiers | Two elemental flat-damage affixes T3; other conversion T3; Elemental Damage % T2 | Two elemental flat-damage affixes T2; other conversion T2; Elemental Damage % T1 |
+| Fixed Tiers | Two elemental flat-damage affixes T3, second conversion affix T3, Elemental Damage % T2 | Two elemental flat-damage affixes T2, second conversion affix T2, Elemental Damage % T1 |
 | Random affixes | 1 | 1 |
 
 ### Bloodthirst
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | Critical Strike Chance `+25%`; Critical Strike Damage `+50%` | Critical Strike Chance `+25%`; Critical Strike Damage `+50%` |
-| Fixed Tiers | Random elemental flat damage T3; Critical Strike Chance T2; random Undead/Human/Giant Slayer T3; Attack Speed T3 | Random elemental flat damage T2; Critical Strike Chance T1; random Undead/Human/Giant Slayer T2; Attack Speed T1 |
+| Fixed Tiers | Random elemental flat damage T3, Critical Strike Chance T2, random Undead/Human/Giant Slayer T3, Attack Speed T3 | Random elemental flat damage T2, Critical Strike Chance T1, random Undead/Human/Giant Slayer T2, Attack Speed T1 |
 | Random affixes | 1 | 1 |
 | Alienations | 2 | 2 |
-
-Each successful Alienation consumes one use. The remaining count appears on the item.
 
 ### Ancient
 
@@ -101,32 +110,28 @@ The main element is selected from Frost and Lightning.
 
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | `50%` Physical converted to the main element; main-element Damage `+20%` | `50%` Physical converted to the main element; main-element Damage `+20%` |
-| Fixed Tiers | Main-element Compound Damage T2; main-element flat Damage T3; Elemental Resistance Penetration T3; Armor Penetration T3 | Main-element Compound Damage T2; main-element flat Damage T2; Elemental Resistance Penetration T2; Armor Penetration T2 |
+| Fixed Tiers | Main-element Compound Damage T2, main-element flat Damage T3, Elemental Resistance Penetration T3, Armor Penetration T3 | Main-element Compound Damage T2, main-element flat Damage T2, Elemental Resistance Penetration T2, Armor Penetration T2 |
 | Random affixes | 1 | 1 |
 | Sealed affix | One maximum-roll main-element flat Damage T3 | One maximum-roll main-element flat Damage T3 |
 
 ### Nature
 
-The active element cycles Fire → Frost → Lightning after each attack.
-
 | Parameter | Ordinary | Celestial |
 | --- | --- | --- |
-| Fixed values | `50%` Physical converted to the active element; Attack Speed `+15%` | `50%` Physical converted to the active element; Attack Speed `+15%` |
-| Fixed Tiers | Elemental Damage % T2; Physical Damage T3; Physical Compound Damage T3; Attack Range T3 | Elemental Damage % T1; Physical Damage T1; Physical Compound Damage T2; Attack Range T2 |
+| Fixed Tiers | Elemental Damage % T2, Physical Damage T3, Physical Compound Damage T3, Attack Range T3 | Elemental Damage % T1, Physical Damage T1, Physical Compound Damage T2, Attack Range T2 |
 | Random affixes | 1 | 1 |
-| Infusion affix | One T2; type selected once, value rolled three times with the best kept | One T2; type selected once, value rolled three times with the best kept |
 
-Nature weapons can continue accumulating Infusion, reroll at `100%`, or use an Infusion Gem directly.
+Nature Rune-Cursed Weapons crafted from blank weapons start with an [Infusion Affix](infusion.md).
 
 ## Related Systems
 
-- Alienation preserves the Rune archetype.
-- Rune-Cursed Weapons cannot use the ordinary enchanting process.
-- Bloodthirst supports at most two Alienations; Nature supports repeatable Infusion.
-- Some generated blank chest or fishing weapons have a `1%` chance to become Rune-Cursed directly.
+- [Alienation](alien-orb.md) preserves the weapon’s Rune archetype.
+- Rune-Cursed Weapons cannot be enchanted or gain more main affixes from ordinary Rune Stones.
+- Bloodthirst weapons can undergo Alienation up to twice. The tooltip shows the remaining uses after each Alienation.
+- On Nature weapons, you can use an Infusion Gem to replace the [Infusion Affix](infusion.md) at any time.
+- You can also find Rune-Cursed Weapons as [monster drops](../obtaining/monster-drops.md#weapon-drops), in [chests](../obtaining/chests-and-trades.md), and by [fishing](../obtaining/fishing.md). [Weapons used in the recipes above](#families) have a 1% chance to be Rune-Cursed, except for Exceptional weapons.
 
 ## Related Data
 
-- [Weapon Affixes](../reference/weapon-affixes.md) lists the default ranges for the corresponding affixes.
+- [Weapon Affixes](../reference/weapon-affixes.md) lists the default value ranges for each Tier.
 - Server configuration may change affix values.

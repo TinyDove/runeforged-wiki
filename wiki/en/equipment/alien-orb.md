@@ -1,61 +1,50 @@
 # Alien Gem
 
-An Alien Gem turns equipment into Alien equipment and rolls one or more random changes. The result can be stronger, weaker, or keep its current affixes.
+An Alien Gem makes an item Cursed, adds the Alien prefix to its name, and fully restores its durability.
 
 ## Using an Alien Gem
 
-Combine one Alien Gem with any of the following in a crafting grid:
+Combine an Alien Gem with an item that has not been Alienated. Cursed items and Rune-Cursed weapons qualify. Mirrored items cannot be Alienated.
 
-- affixable equipment that has not yet been Alienated, including Cursed and Rune-Cursed equipment;
-- a Bloodthirst Rune-Cursed Weapon with remaining Alienations.
-
-## Guaranteed Changes
-
-- Quality becomes Cursed and the name gains the Alien prefix.
-- Durability is fully restored.
-- A Bloodthirst weapon consumes one remaining Alienation.
+A Bloodthirst weapon can be Alienated twice. The tooltip shows how many uses remain.
 
 ## Random Changes
 
-A standard Alienation makes `1–5` random-change rolls. Each roll chooses equally among the changes currently included in the pool. The pool includes a blank change that preserves the current affix state, while every other change resolves from the item's current state.
+A regular Alien Gem applies one change. A Celestial Alien Gem applies two changes in succession and uses only one of a Bloodthirst weapon’s two Alienations.
+
+Each available change is equally likely.
 
 | Change | Result |
 | --- | --- |
-| Blank change | Preserves the current affix state |
+| Affixes unchanged | Keeps the current affixes and their values |
 | Replace affix | Removes one random main affix and rolls a compatible replacement |
-| Add negative curse | Adds one compatible negative curse if the original item had none; removes it if the original item already had one |
-| Add main affixes | Attempts to add a random `1–5` compatible affixes, limited by remaining capacity and the available affix pool |
-| Change Tier | Selects another T4–T1 Tier for one main affix |
+| Add or remove a negative curse | Adds a compatible negative curse if none is present, or removes the existing one |
+| Add main affixes | Adds 1–5 compatible main affixes, subject to available slots and affix conflicts |
+| Change Tier | Changes one main affix to a different Tier between T4 and T1 |
 | Reroll value | Rerolls one main affix inside its existing Tier |
 | Add T0 | Adds one eligible Alien T0 if the item has no Alien T0 |
-| Add maximum T2 | Adds one extra compatible fixed Affix at maximum-value T2; at most once per Alienation. It is distinct from a Sealed fixed Affix |
+| Add maximum T2 | Adds one fixed T2 affix at its maximum value, at most once per Alienation |
 | Distort highest Tier | Multiplies one highest-Tier main affix by `0.8–1.5` |
 | Empower Infusion | Multiplies an existing Infusion Affix by `1.2–1.5` |
-| Break the Masterwork limit | With effective Masterwork, raises Masterwork Quality beyond its normal limit; at most once per Alienation |
+| Break the Masterwork limit | Raises Masterwork Quality above its normal cap if the item has a masterworked affix. Can occur once per Alienation. |
 
 Distortion can reduce the selected affix to `80%` of its former value. If the distorted main affix crosses beyond the T1 maximum into T0, its value is normalized to that affix's fixed T0 value.
 
 Change Tier, Reroll Value, and Distort Highest Tier select from non-masterworked affixes. If Replace Affix selects a masterworked affix, its Masterwork selection transfers to the replacement.
 
-Breaking the Masterwork limit can produce at most `50.0` quality. Its minimum depends on the quality before Alienation:
+### Breaking the Masterwork limit
 
-```text
-Minimum quality = 30 + (clamp(old quality, 5, 25) - 5) × 0.5
-```
+The maximum result is 50. For each point of Masterwork Quality between 5 and 25 before Alienation, the minimum result increases by 0.5.
 
-An old quality of 5 or lower therefore produces `30–50`; an old quality of 25 produces `40–50`.
+| Masterwork Quality before Alienation | Quality after breaking the limit |
+| --- | --- |
+| 5 or less | 30–50 |
+| 15 | 35–50 |
+| 25 or more | 40–50 |
 
 ## Affix Count
 
-When Add Main Affixes is selected, it attempts to add a random `1–5` compatible affixes. The final number depends on remaining space and the available affix pool. Alienation preserves an existing Charged Gem modification and uses its modified main-affix capacity.
-
-The following limits count main and curse-area affixes together.
-
-| Gem state | Without a separate Legendary Affix | With a separate Legendary Affix |
-| --- | ---: | ---: |
-| Unmodified equipment and both tiers of non-Obsidian Gem Weapons | 8 | 7 |
-| Charged Obsidian modification or either tier of Obsidian weapon | 9 | 8 |
-| Charged Amethyst, Lapis Lazuli, Ruby, or Emerald modification | 7 | 6 |
+Main and curse-area affixes together have a limit of 8, or 7 if the item keeps a separate Legendary affix.
 
 ## Weapon T0 Affixes
 
@@ -68,6 +57,8 @@ The following limits count main and curse-area affixes together.
 | Ignore Armor | Physical attacks use an ignore-armor calculation | None |
 | Keep on Death | The item is retained on player death | None |
 
+An [Exceptional Weapon](exceptional-weapons.md) that already grants Keep on Death, Explosion on Hit, or Lightning on Hit cannot roll the matching Alien effect.
+
 ## Armor T0 Affixes
 
 | Affix | Effect |
@@ -77,8 +68,6 @@ The following limits count main and curse-area affixes together.
 | Regeneration per 5s | Restores 1 health every 5 seconds |
 | Keep on Death | The item is retained on player death |
 
+## Negative Curses
+
 Negative-curse ranges are listed under [Cursed Equipment](curses.md).
-
-## Celestial Alien Gem
-
-A Celestial Alien Gem uses the same change pool and affix-capacity rules, then makes `4–6` random-change rolls.
