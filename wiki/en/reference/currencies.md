@@ -48,9 +48,9 @@ Use on an [eligible Rare weapon](../equipment/rune-cursed-weapons.md#families) t
 | Military Rune Gem | +20% Single-Wield damage, +20% Dash Attack damage |
 | Molten Rune Gem | 50% Physical converted to Fire, +0.5 attack range |
 | Purification Rune Gem | 50% Physical converted to Holy, recover 2 life on kill |
-| Resonance Rune Gem | +20% Elemental Damage. Converts 20% of Physical Damage to a random element compatible with the weapon’s existing affixes |
+| Resonance Rune Gem | +20% Elemental Damage. Converts 20% of Physical Damage to Fire, Frost, Lightning, and Holy Damage, 5% each. |
 | Bloodthirst Rune Gem | +25% critical strike chance, +50% critical strike damage |
-| Ancient Rune Gem | 50% Physical converted to Frost or Lightning, +20% damage of the same element |
+| Ancient Rune Gem | Converts 25% of Physical Damage to Frost and 25% to Lightning. Increases both Frost and Lightning Damage by 20%. |
 | Nature Rune Gem | 50% Physical converted to the active element, +15% attack speed |
 
 ## Celestial Rune Stones and Gems

@@ -1,10 +1,10 @@
 # Rune-Cursed Weapons
 
-Craft a blank weapon with the specified Rune Stones or gems, or use a Rune Gem to preserve the stats of a Rare weapon. Either recipe makes the weapon Cursed and grants the corresponding Rune affix.
+Craft a Common weapon with the specified Rune Stones or gems to make it Cursed and give it the corresponding Rune affix.
 
 ## Archetypes and Eligible Weapons {#families}
 
-| Archetype | Materials for a blank weapon | Eligible weapons |
+| Archetype | Crafting materials | Eligible weapons |
 | --- | --- | --- |
 | Foundation | Shaping Stone × 8 | Sword, Axe, Greatsword, Rapier, Spear |
 | Military | Reinforcement Stone × 8 | Sword, Rapier, Dagger, Spear |
@@ -15,9 +15,9 @@ Craft a blank weapon with the specified Rune Stones or gems, or use a Rune Gem t
 | Ancient | Sealed Gem × 4 | Sword, Axe, Greatsword, Scythe, Spear |
 | Nature | Infusion Gem × 4 | Sword, Dagger, Rapier, Scythe, Spear |
 
-## Crafting with a Blank Weapon
+## Crafting
 
-Place an unenchanted Common weapon with no main affixes or Transmutation in the center of the crafting table. A blank weapon with only a Sealed fixed affix also qualifies. The result has full durability even if the input was damaged.
+Place an unenchanted Common weapon with no main affixes or Transmutation in the center of the crafting table. A Common weapon with only a Sealed fixed affix also qualifies. The result has full durability even if the input was damaged.
 
 | Quantity | Layout |
 | --- | --- |
@@ -28,17 +28,9 @@ To craft a Celestial Rune-Cursed Weapon, use the Celestial version of every Rune
 
 Celestial weapons have higher Tiers on some affixes. Celestial Foundation and Military weapons also gain one extra random affix.
 
-[Gem Weapons and weapons with Charged Gem modifications](infused-gems.md) cannot serve as blank bases.
-
-## Rare Weapons and Rune Gems {#rune-gems}
-
-Combine one eligible Rare weapon from the table above with one matching Rune Gem in the crafting grid. The weapon gains the corresponding Rune affix and keeps its existing affixes, enchantments, Infusion, Masterwork, Transmutation, and gem modification. Conflicts with existing properties prevent crafting. Gem Weapons and Mirrored items are ineligible.
-
-To craft a Rune Gem, place one ordinary Ascension Stone in the center and use the blank weapon layout with ordinary Rune Stones or gems. For example, surround the stone with four Alien Gems in a cross to make a Bloodthirst Rune Gem.
+[Gem Weapons and weapons with Charged Gem modifications](infused-gems.md) cannot be used in this recipe.
 
 ## Rune Affixes
-
-Both blank weapon recipes and Rune Gems on Rare weapons grant the following Rune affixes.
 
 | Archetype | Rune affix effect |
 | --- | --- |
@@ -51,11 +43,11 @@ Both blank weapon recipes and Rune Gems on Rare weapons grant the following Rune
 | Ancient | 50% Physical converted to Frost or Lightning, +20% damage of the same element |
 | Nature | 50% Physical converted to the active element, +15% attack speed |
 
-Resonance and Ancient Rune Gems choose a compatible element at random. Nature cycles through Fire, Frost, and Lightning after each attack.
+Nature cycles through Fire, Frost, and Lightning after each attack.
 
-## Additional Affixes from Blank Weapons
+## Additional Affixes
 
-The tables below apply only to recipes that use blank weapons. Affixes with a fixed Tier roll a value within that Tier’s range. Random affixes roll at T3, T2, or T1.
+Crafting with a Common weapon also grants the affixes listed below. Affixes with a fixed Tier roll a value within that Tier’s range. Random affixes roll at T3, T2, or T1.
 
 ### Foundation
 
@@ -121,7 +113,26 @@ The main element is selected from Frost and Lightning.
 | Fixed Tiers | Elemental Damage % T2, Physical Damage T3, Physical Compound Damage T3, Attack Range T3 | Elemental Damage % T1, Physical Damage T1, Physical Compound Damage T2, Attack Range T2 |
 | Random affixes | 1 | 1 |
 
-Nature Rune-Cursed Weapons crafted from blank weapons start with an [Infusion Affix](infusion.md).
+Nature Rune-Cursed Weapons crafted from Common weapons start with an [Infusion Affix](infusion.md).
+
+## Rune Gems {#rune-gems}
+
+Combine a Rune Gem with an [eligible Rare weapon](#families) in the crafting grid. The weapon becomes Cursed and gains the effect listed below. It keeps its existing affixes, enchantments, Infusion, Masterwork, Transmutation, and gem modification.
+
+| Rune Gem | Rune affix effect |
+| --- | --- |
+| Foundation Rune Gem | +2 Physical damage, +10% Physical damage |
+| Military Rune Gem | +20% Single-Wield damage, +20% Dash Attack damage |
+| Molten Rune Gem | 50% Physical converted to Fire, +0.5 attack range |
+| Purification Rune Gem | 50% Physical converted to Holy, recover 2 life on kill |
+| Resonance Rune Gem | +20% Elemental Damage. Converts 20% of Physical Damage to Fire, Frost, Lightning, and Holy Damage, 5% each. |
+| Bloodthirst Rune Gem | +25% critical strike chance, +50% critical strike damage |
+| Ancient Rune Gem | Converts 25% of Physical Damage to Frost and 25% to Lightning. Increases both Frost and Lightning Damage by 20%. |
+| Nature Rune Gem | 50% Physical converted to the active element, +15% attack speed |
+
+You cannot use Rune Gems on Gem Weapons or Mirrored items. A Rune Gem that converts Physical Damage to elemental damage is [incompatible with](../reference/weapon-affixes.md#conflicts) affixes that convert elemental damage to Physical or grant extra elemental damage based on Physical Damage.
+
+[View Rune Gem recipes](currency-workflow.md#gem-recipes)
 
 ## Related Systems
 

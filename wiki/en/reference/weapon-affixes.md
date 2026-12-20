@@ -36,10 +36,10 @@ Armor Penetration affects full Armor for Physical Damage and the partial Armor u
 
 | Affix | Eligible | T3 | T2 | T1 |
 | --- | --- | --- | --- | --- |
-| Gain X% of Physical Damage as Extra Fire Damage | All except Tridents | 16%–24% | 24%–32% | 32%–40% |
-| Gain X% of Physical Damage as Extra Frost Damage | All weapons | 16%–24% | 24%–32% | 32%–40% |
-| Gain X% of Physical Damage as Extra Lightning Damage | All weapons | 16%–24% | 24%–32% | 32%–40% |
-| Gain X% of Physical Damage as Extra Holy Damage | All weapons | 16%–24% | 24%–32% | 32%–40% |
+| Extra Fire from Phys. | All except Tridents | 16%–24% | 24%–32% | 32%–40% |
+| Extra Frost from Phys. | All weapons | 16%–24% | 24%–32% | 32%–40% |
+| Extra Lightning from Phys. | All weapons | 16%–24% | 24%–32% | 32%–40% |
+| Extra Holy from Phys. | All weapons | 16%–24% | 24%–32% | 32%–40% |
 
 For example, “Gain 32% of Physical Damage as Extra Fire Damage” adds 32 Fire Damage to a hit that deals 100 Physical Damage. Fire and Lightning can appear together. Fire conflicts with Frost, and Lightning conflicts with Holy. See [Damage Calculation](../combat/damage-pipeline.md#extra-element).
 
@@ -143,6 +143,8 @@ Against a Giant variant, independent multipliers also apply: Giant Slayer `×2.0
 | Lightning and Holy | Each Lightning affix for flat damage, compound damage, Physical conversion, or extra damage conflicts with all four types of Holy affix |
 | Extra elemental damage | Conflicts with Physical-to-element and Elemental-to-Physical conversion. Pure Transmutation’s own conversion is exempt |
 | Blessings and elements | Each Blessing conflicts with the four affix types above for one element. Sun excludes Frost, Shadows excludes Holy, Storms excludes Fire, and Otherworlds excludes Lightning. |
+
+[Rune Gems](../equipment/rune-cursed-weapons.md#rune-gems) allow multiple Physical conversion effects to stack. Fire can coexist with Frost, and Lightning with Holy. Physical conversion still conflicts with converting elemental damage to Physical or gaining extra elemental damage from Physical Damage.
 
 ## Which weapons can get these affixes?
 

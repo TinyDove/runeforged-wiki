@@ -134,7 +134,7 @@ Spawn rules affect newly spawned mobs. The chunk allowances apply only when the 
 | What it controls | Command option | Default |
 | --- | --- | ---: |
 | Chest Rewards | `loot.chests.enabled` | `true` |
-| Extra chest rolls (×) | `loot.chests.extra_roll_chance_multiplier` | `1` |
+| Extra chest reward chance (×) | `loot.chests.extra_roll_chance_multiplier` | `1` |
 | Chest reward amount (×) | `loot.chests.reward_count_multiplier` | `1` |
 | Extra chest weapons | `loot.chests.extra_weapon_rewards_enabled` | `true` |
 | Ultra-rare chest loot | `loot.chests.ultra_rare_rewards_enabled` | `true` |
