@@ -10,7 +10,7 @@ All eligible effects have an equal chance to appear. The effect takes no main af
 
 | Effect | When it applies |
 | --- | --- |
-| Doubles Masterwork bonuses | At Masterwork Quality 25, each mastered affix gains 50% |
+| Doubles Masterwork bonuses | The bonus to each masterworked affix increases from 1% to 2% per point of Masterwork Quality |
 | Kept on death | You keep this weapon when you die, even if it is in your inventory |
 | Direct kills reset this hand’s attack cooldown | Melee weapons only. A direct kill resets the cooldown of normal attacks with that hand |
 | Triggers an explosion | On hits that deal Fire damage |
